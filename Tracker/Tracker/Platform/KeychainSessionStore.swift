@@ -11,7 +11,7 @@ import Security
 struct KeychainSessionStore {
     /// Keychain service name (kSecAttrService). Production default;
     /// tests inject a unique throwaway.
-    var service = "com.example.tracker.auth-session"
+    var service = "\(Bundle.main.bundleIdentifier ?? "com.example.tracker").auth-session"
     private let account = "session"
 
     /// The persisted profile, or nil when signed out / undecodable.
