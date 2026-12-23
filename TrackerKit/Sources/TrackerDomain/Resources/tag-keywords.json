@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "lexicon": [
+    { "id": "work", "keywords": ["work", "deadline", "meeting", "boss", "project", "office", "job", "email"] },
+    { "id": "social", "keywords": ["friend", "friends", "party", "dinner", "date", "family", "people", "hangout"] },
+    { "id": "alone", "keywords": ["alone", "solo", "quiet"] },
+    { "id": "travel", "keywords": ["travel", "flight", "trip", "airport", "drive", "commute"] },
+    { "id": "home", "keywords": ["home", "house", "chores", "cleaning"] },
+    { "id": "poorsleep", "keywords": ["no sleep", "insomnia", "couldn", "barely slept", "restless", "poor sleep", "bad sleep"] },
+    { "id": "tired", "keywords": ["tired", "exhausted", "fatigue", "drained", "sleepy", "groggy", "foggy"] },
+    { "id": "pain", "keywords": ["pain", "ache", "sore", "hurts", "headache", "cramp"] },
+    { "id": "sick", "keywords": ["sick", "cold", "flu", "nausea", "fever"] },
+    { "id": "stressed", "keywords": ["stress", "stressed", "overwhelmed", "pressure", "swamped", "frazzled"] },
+    { "id": "calm", "keywords": ["calm", "relaxed", "peaceful", "chill", "unwound"] },
+    { "id": "sad", "keywords": ["sad", "down", "blue", "cry", "upset", "low", "depressed"] },
+    { "id": "anxious", "keywords": ["anxious", "anxiety", "nervous", "worried", "on edge", "panic"] },
+    { "id": "happy", "keywords": ["happy", "great", "good", "joy", "excited", "content", "wonderful"] },
+    { "id": "exercise", "keywords": ["gym", "run", "ran", "workout", "exercise", "walk", "yoga", "soccer", "lift"] },
+    { "id": "caffeine", "keywords": ["coffee", "caffeine", "espresso", "latte", "energy drink"] },
+    { "id": "alcohol", "keywords": ["wine", "beer", "drink", "drinks", "alcohol", "cocktail", "hungover"] },
+    { "id": "screen", "keywords": ["screen", "phone", "scroll", "tv", "netflix", "doomscroll"] },
+    { "id": "outdoors", "keywords": ["outside", "outdoors", "park", "hike", "sun", "nature"] }
+  ]
+}

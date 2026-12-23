@@ -1,0 +1,704 @@
+{
+  "eventDays": {
+    "ev_soccer": 12,
+    "ev_jog": 56,
+    "ev_proj": 95,
+    "ev_caf": 132
+  },
+  "todayDow": 2,
+  "detectTags": [
+    {
+      "text": "Deadline at the office, totally swamped",
+      "tags": [
+        "work",
+        "stressed"
+      ]
+    },
+    {
+      "text": "barely slept, groggy all day",
+      "tags": [
+        "poorsleep",
+        "tired"
+      ]
+    },
+    {
+      "text": "great run in the park",
+      "tags": [
+        "happy",
+        "exercise",
+        "outdoors"
+      ]
+    },
+    {
+      "text": "wine with friends",
+      "tags": [
+        "social",
+        "alcohol"
+      ]
+    },
+    {
+      "text": "",
+      "tags": []
+    },
+    {
+      "text": "deadline at work today",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "text": "dinner with friends",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "text": "quiet solo evening",
+      "tags": [
+        "alone"
+      ]
+    },
+    {
+      "text": "long flight this morning",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "text": "did chores around the house",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "text": "insomnia again, restless night",
+      "tags": [
+        "poorsleep"
+      ]
+    },
+    {
+      "text": "so exhausted and drained",
+      "tags": [
+        "tired"
+      ]
+    },
+    {
+      "text": "shoulder ache and sore back",
+      "tags": [
+        "pain"
+      ]
+    },
+    {
+      "text": "caught a cold, slight fever",
+      "tags": [
+        "sick"
+      ]
+    },
+    {
+      "text": "overwhelmed by pressure at the office",
+      "tags": [
+        "work",
+        "stressed"
+      ]
+    },
+    {
+      "text": "relaxed and peaceful afternoon",
+      "tags": [
+        "calm"
+      ]
+    },
+    {
+      "text": "feeling down and blue",
+      "tags": [
+        "sad"
+      ]
+    },
+    {
+      "text": "nervous and worried, on edge",
+      "tags": [
+        "anxious"
+      ]
+    },
+    {
+      "text": "excited and content",
+      "tags": [
+        "happy"
+      ]
+    },
+    {
+      "text": "gym then yoga before lunch",
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "text": "two espresso shots",
+      "tags": [
+        "caffeine"
+      ]
+    },
+    {
+      "text": "a glass of wine at dinner",
+      "tags": [
+        "social",
+        "alcohol"
+      ]
+    },
+    {
+      "text": "doomscrolled on my phone",
+      "tags": [
+        "screen"
+      ]
+    },
+    {
+      "text": "hike in nature, lots of sun",
+      "tags": [
+        "outdoors"
+      ]
+    },
+    {
+      "text": "Wired, couldn’t wind down.",
+      "tags": [
+        "poorsleep",
+        "sad"
+      ]
+    },
+    {
+      "text": "Steady day.",
+      "tags": []
+    },
+    {
+      "text": "Felt foggy.",
+      "tags": [
+        "tired"
+      ]
+    },
+    {
+      "text": "Good energy.",
+      "tags": [
+        "happy"
+      ]
+    },
+    {
+      "text": "Snappy with people.",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "text": "Calm evening.",
+      "tags": [
+        "calm"
+      ]
+    }
+  ],
+  "detectTagsNull": [],
+  "dueStatus": [
+    {
+      "t": "impat",
+      "logged": false,
+      "result": {
+        "due": true,
+        "overdue": false
+      }
+    },
+    {
+      "t": "impat",
+      "logged": true,
+      "result": {
+        "due": false,
+        "overdue": false
+      }
+    },
+    {
+      "t": "thirst",
+      "logged": false,
+      "result": {
+        "due": true,
+        "overdue": false
+      }
+    },
+    {
+      "t": "thirst",
+      "logged": true,
+      "result": {
+        "due": false,
+        "overdue": false
+      }
+    },
+    {
+      "t": "prod",
+      "logged": false,
+      "result": {
+        "due": true,
+        "overdue": true,
+        "period": "this week"
+      }
+    },
+    {
+      "t": "prod",
+      "logged": true,
+      "result": {
+        "due": true,
+        "overdue": false,
+        "period": "this week"
+      }
+    },
+    {
+      "t": "sleep",
+      "logged": false,
+      "result": {
+        "due": false,
+        "overdue": false
+      }
+    },
+    {
+      "t": "sleep",
+      "logged": true,
+      "result": {
+        "due": false,
+        "overdue": false
+      }
+    },
+    {
+      "t": "head",
+      "logged": false,
+      "result": {
+        "due": true,
+        "overdue": false
+      }
+    },
+    {
+      "t": "head",
+      "logged": true,
+      "result": {
+        "due": false,
+        "overdue": false
+      }
+    },
+    {
+      "t": "mood",
+      "logged": false,
+      "result": {
+        "due": true,
+        "overdue": false
+      }
+    },
+    {
+      "t": "mood",
+      "logged": true,
+      "result": {
+        "due": false,
+        "overdue": false
+      }
+    }
+  ],
+  "cueFor": [
+    {
+      "cadence": "daily",
+      "cue": "Every day"
+    },
+    {
+      "cadence": "weekly",
+      "cue": "Every Sunday"
+    },
+    {
+      "cadence": "whenever",
+      "cue": "Anytime"
+    },
+    {
+      "cadence": "morning",
+      "cue": "Every morning"
+    },
+    {
+      "cadence": "afternoon",
+      "cue": "Every afternoon"
+    },
+    {
+      "cadence": "evening",
+      "cue": "Every evening"
+    }
+  ],
+  "normVal": [
+    {
+      "t": "impat",
+      "v": null,
+      "result": null
+    },
+    {
+      "t": "impat",
+      "v": 0,
+      "result": 0
+    },
+    {
+      "t": "impat",
+      "v": 3,
+      "result": 0.6
+    },
+    {
+      "t": "impat",
+      "v": 5,
+      "result": 1
+    },
+    {
+      "t": "thirst",
+      "v": 0,
+      "result": 0
+    },
+    {
+      "t": "thirst",
+      "v": 1,
+      "result": 0.5
+    },
+    {
+      "t": "thirst",
+      "v": 2,
+      "result": 1
+    },
+    {
+      "t": "prod",
+      "v": 0,
+      "result": 0
+    },
+    {
+      "t": "prod",
+      "v": 2,
+      "result": 1
+    },
+    {
+      "t": "sleep",
+      "v": 3,
+      "result": 0
+    },
+    {
+      "t": "sleep",
+      "v": 7.5,
+      "result": 0.6428571428571429
+    },
+    {
+      "t": "sleep",
+      "v": 10,
+      "result": 1
+    },
+    {
+      "t": "head",
+      "v": 0,
+      "result": 0
+    },
+    {
+      "t": "head",
+      "v": 1,
+      "result": 1
+    },
+    {
+      "t": "mood",
+      "v": "Steady day.",
+      "result": null
+    }
+  ],
+  "valLabel": [
+    {
+      "t": "impat",
+      "v": null,
+      "result": "—"
+    },
+    {
+      "t": "impat",
+      "v": 0,
+      "result": "0"
+    },
+    {
+      "t": "impat",
+      "v": 3,
+      "result": "3"
+    },
+    {
+      "t": "impat",
+      "v": 5,
+      "result": "5"
+    },
+    {
+      "t": "thirst",
+      "v": 0,
+      "result": "None"
+    },
+    {
+      "t": "thirst",
+      "v": 1,
+      "result": "Light"
+    },
+    {
+      "t": "thirst",
+      "v": 2,
+      "result": "Heavy"
+    },
+    {
+      "t": "prod",
+      "v": 0,
+      "result": "Not productive"
+    },
+    {
+      "t": "prod",
+      "v": 2,
+      "result": "Productive"
+    },
+    {
+      "t": "sleep",
+      "v": 3,
+      "result": "3h"
+    },
+    {
+      "t": "sleep",
+      "v": 7.5,
+      "result": "7.5h"
+    },
+    {
+      "t": "sleep",
+      "v": 10,
+      "result": "10h"
+    },
+    {
+      "t": "head",
+      "v": 0,
+      "result": "No"
+    },
+    {
+      "t": "head",
+      "v": 1,
+      "result": "Yes"
+    },
+    {
+      "t": "mood",
+      "v": "Steady day.",
+      "result": "Steady day."
+    }
+  ],
+  "tagMeta": [
+    {
+      "id": "work",
+      "result": {
+        "id": "work",
+        "label": "Work",
+        "emoji": "💼",
+        "group": "Context"
+      }
+    },
+    {
+      "id": "soup",
+      "result": {
+        "id": "soup",
+        "label": "Soup",
+        "emoji": "🏷️",
+        "group": "Custom"
+      }
+    },
+    {
+      "id": "meditation",
+      "result": {
+        "id": "meditation",
+        "label": "Meditation",
+        "emoji": "🏷️",
+        "group": "Custom"
+      }
+    }
+  ],
+  "tagCount": [
+    {
+      "tag": "work",
+      "count": 82
+    },
+    {
+      "tag": "home",
+      "count": 0
+    },
+    {
+      "tag": "travel",
+      "count": 0
+    },
+    {
+      "tag": "social",
+      "count": 18
+    },
+    {
+      "tag": "alone",
+      "count": 0
+    },
+    {
+      "tag": "poorsleep",
+      "count": 27
+    },
+    {
+      "tag": "tired",
+      "count": 19
+    },
+    {
+      "tag": "pain",
+      "count": 0
+    },
+    {
+      "tag": "sick",
+      "count": 0
+    },
+    {
+      "tag": "stressed",
+      "count": 48
+    },
+    {
+      "tag": "calm",
+      "count": 0
+    },
+    {
+      "tag": "sad",
+      "count": 22
+    },
+    {
+      "tag": "anxious",
+      "count": 0
+    },
+    {
+      "tag": "happy",
+      "count": 6
+    },
+    {
+      "tag": "exercise",
+      "count": 48
+    },
+    {
+      "tag": "caffeine",
+      "count": 94
+    },
+    {
+      "tag": "alcohol",
+      "count": 14
+    },
+    {
+      "tag": "screen",
+      "count": 0
+    },
+    {
+      "tag": "outdoors",
+      "count": 18
+    }
+  ],
+  "topTags": [
+    {
+      "existingNames": [],
+      "dismissed": [],
+      "result": [
+        {
+          "id": "caffeine",
+          "label": "Caffeine",
+          "emoji": "☕️",
+          "group": "Lifestyle",
+          "count": 94
+        },
+        {
+          "id": "work",
+          "label": "Work",
+          "emoji": "💼",
+          "group": "Context",
+          "count": 82
+        },
+        {
+          "id": "exercise",
+          "label": "Exercise",
+          "emoji": "🏃",
+          "group": "Lifestyle",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "existingNames": [
+        "Work"
+      ],
+      "dismissed": [],
+      "result": [
+        {
+          "id": "caffeine",
+          "label": "Caffeine",
+          "emoji": "☕️",
+          "group": "Lifestyle",
+          "count": 94
+        },
+        {
+          "id": "exercise",
+          "label": "Exercise",
+          "emoji": "🏃",
+          "group": "Lifestyle",
+          "count": 48
+        },
+        {
+          "id": "stressed",
+          "label": "Stressed",
+          "emoji": "😰",
+          "group": "Mind",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "existingNames": [],
+      "dismissed": [
+        "caffeine"
+      ],
+      "result": [
+        {
+          "id": "work",
+          "label": "Work",
+          "emoji": "💼",
+          "group": "Context",
+          "count": 82
+        },
+        {
+          "id": "exercise",
+          "label": "Exercise",
+          "emoji": "🏃",
+          "group": "Lifestyle",
+          "count": 48
+        },
+        {
+          "id": "stressed",
+          "label": "Stressed",
+          "emoji": "😰",
+          "group": "Mind",
+          "count": 48
+        }
+      ]
+    },
+    {
+      "existingNames": [
+        "Impatience",
+        "Thirst",
+        "Productivity",
+        "Sleep",
+        "Headache",
+        "Mood note"
+      ],
+      "dismissed": [],
+      "result": [
+        {
+          "id": "caffeine",
+          "label": "Caffeine",
+          "emoji": "☕️",
+          "group": "Lifestyle",
+          "count": 94
+        },
+        {
+          "id": "work",
+          "label": "Work",
+          "emoji": "💼",
+          "group": "Context",
+          "count": 82
+        },
+        {
+          "id": "exercise",
+          "label": "Exercise",
+          "emoji": "🏃",
+          "group": "Lifestyle",
+          "count": 48
+        }
+      ]
+    }
+  ]
+}

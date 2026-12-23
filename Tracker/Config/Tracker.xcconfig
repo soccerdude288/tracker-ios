@@ -1,0 +1,7 @@
+// Shared build settings. The app builds for the Simulator as is.
+// To run on a device, copy Local.example.xcconfig to Local.xcconfig and
+// set your own bundle ID and Apple team ID there. Local.xcconfig is ignored
+// by git.
+APP_BUNDLE_ID = com.example.tracker
+
+#include? "Local.xcconfig"

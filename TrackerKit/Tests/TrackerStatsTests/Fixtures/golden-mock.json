@@ -1,0 +1,5974 @@
+{
+  "eventImpact": [
+    {
+      "ev": "ev_soccer",
+      "t": "impat",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "impat",
+        "delta": -0.019696969696969602,
+        "tStat": -0.4654831935369164,
+        "d": -0.15719243045812012,
+        "p": 0.6415855040395853,
+        "conf": 36,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 11,
+        "nA": 36,
+        "rawBefore": 2.1818181818181817,
+        "rawAfter": 2.0833333333333335
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "impat",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "impat",
+        "delta": -0.05257985257985265,
+        "tStat": -1.230625957594391,
+        "d": -0.40831979029979854,
+        "p": 0.21846292747350438,
+        "conf": 78,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 11,
+        "nA": 37,
+        "rawBefore": 2.1818181818181817,
+        "rawAfter": 1.9189189189189189
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "impat",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "impat",
+        "delta": -0.003030303030302939,
+        "tStat": -0.05496497099292962,
+        "d": -0.022857516044124032,
+        "p": 0.9561662332780014,
+        "conf": 4,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 14,
+        "lag": 0,
+        "nB": 11,
+        "nA": 12,
+        "rawBefore": 2.1818181818181817,
+        "rawAfter": 2.1666666666666665
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "impat",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "impat",
+        "delta": -0.0254047322540476,
+        "tStat": -0.6454981578899751,
+        "d": -0.20375898811542698,
+        "p": 0.5186042890223632,
+        "conf": 48,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 84,
+        "lag": 0,
+        "nB": 11,
+        "nA": 73,
+        "rawBefore": 2.1818181818181817,
+        "rawAfter": 2.0547945205479454
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "impat",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "impat",
+        "delta": 0.05714285714285716,
+        "tStat": 0.8164965809277264,
+        "d": 0.436435780471985,
+        "p": 0.4142160660619236,
+        "conf": 59,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 7,
+        "rawBefore": 2.2857142857142856,
+        "rawAfter": 2.5714285714285716
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "thirst",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "thirst",
+        "delta": -0.05833333333333335,
+        "tStat": -0.7037750753998626,
+        "d": -0.23801195083015056,
+        "p": 0.4815727197622175,
+        "conf": 52,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 40,
+        "rawBefore": 0.4166666666666667,
+        "rawAfter": 0.3
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "thirst",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "thirst",
+        "delta": 0.12916666666666668,
+        "tStat": 1.3727689550311304,
+        "d": 0.4090124258649932,
+        "p": 0.16982430394949377,
+        "conf": 83,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 12,
+        "nA": 40,
+        "rawBefore": 0.4166666666666667,
+        "rawAfter": 0.675
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "thirst",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "thirst",
+        "delta": -0.13141025641025642,
+        "tStat": -1.4480065553944703,
+        "d": -0.5831986485324494,
+        "p": 0.1476153046612061,
+        "conf": 85,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 14,
+        "lag": 0,
+        "nB": 12,
+        "nA": 13,
+        "rawBefore": 0.4166666666666667,
+        "rawAfter": 0.15384615384615385
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "thirst",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "thirst",
+        "delta": 0.1995614035087719,
+        "tStat": 2.3292050924456547,
+        "d": 0.6243033538303393,
+        "p": 0.019848158708596575,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 84,
+        "lag": 0,
+        "nB": 12,
+        "nA": 76,
+        "rawBefore": 0.4166666666666667,
+        "rawAfter": 0.8157894736842105
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "thirst",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "thirst",
+        "delta": -0.14285714285714285,
+        "tStat": -1.1547005383792517,
+        "d": -0.6172133998483676,
+        "p": 0.2482131941503969,
+        "conf": 75,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 7,
+        "rawBefore": 0.42857142857142855,
+        "rawAfter": 0.14285714285714285
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "prod",
+      "W": 42,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "prod",
+      "W": 42,
+      "lag": 14,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "prod",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "prod",
+      "W": 84,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "prod",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "sleep",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "sleep",
+        "delta": -0.014590254706533856,
+        "tStat": -0.45466693616559983,
+        "d": -0.1499696564584183,
+        "p": 0.649348917144517,
+        "conf": 35,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 7.641666666666667,
+        "rawAfter": 7.539534883720929
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "sleep",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "sleep",
+        "delta": -0.02621816168327773,
+        "tStat": -0.8200771324557692,
+        "d": -0.27186664932166354,
+        "p": 0.41217202711616086,
+        "conf": 59,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 7.641666666666667,
+        "rawAfter": 7.458139534883722
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "sleep",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "sleep",
+        "delta": -0.024047619047619206,
+        "tStat": -0.6743896338782966,
+        "d": -0.2638017463580485,
+        "p": 0.5000634983561973,
+        "conf": 50,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 14,
+        "lag": 0,
+        "nB": 12,
+        "nA": 15,
+        "rawBefore": 7.641666666666667,
+        "rawAfter": 7.473333333333333
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "sleep",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "sleep",
+        "delta": -0.02780112044817884,
+        "tStat": -0.920247865534923,
+        "d": -0.29401593346164606,
+        "p": 0.3574432032402417,
+        "conf": 64,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 84,
+        "lag": 0,
+        "nB": 12,
+        "nA": 85,
+        "rawBefore": 7.641666666666667,
+        "rawAfter": 7.44705882352941
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "sleep",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "sleep",
+        "delta": -0.003826530612244805,
+        "tStat": -0.09136213091436786,
+        "d": -0.047695939035376285,
+        "p": 0.927204726971516,
+        "conf": 7,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 7.814285714285714,
+        "rawAfter": 7.7875
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "head",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.16279069767441862,
+        "tStat": 2.8577380332470406,
+        "d": 0.6163156344279366,
+        "p": 0.0042668542423722755,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 0,
+        "rawAfter": 0.16279069767441862
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "head",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.18604651162790697,
+        "tStat": 3.0983866769659345,
+        "d": 0.6682152556676456,
+        "p": 0.0019459099082463904,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 42,
+        "lag": 14,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 0,
+        "rawAfter": 0.18604651162790697
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "head",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.13333333333333333,
+        "tStat": 1.4675987714106857,
+        "d": 0.535891301645667,
+        "p": 0.14221331924967795,
+        "conf": 86,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 14,
+        "lag": 0,
+        "nB": 12,
+        "nA": 15,
+        "rawBefore": 0,
+        "rawAfter": 0.13333333333333333
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "head",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.1411764705882353,
+        "tStat": 3.715941223711994,
+        "d": 0.5699993638403508,
+        "p": 0.0002025074564313556,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 84,
+        "lag": 0,
+        "nB": 12,
+        "nA": 85,
+        "rawBefore": 0,
+        "rawAfter": 0.1411764705882353
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "head",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.125,
+        "tStat": 1,
+        "d": 0.5,
+        "p": 0.31731052766472745,
+        "conf": 68,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 0,
+        "rawAfter": 0.125
+      }
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "mood",
+      "W": 42,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "mood",
+      "W": 42,
+      "lag": 14,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "mood",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "mood",
+      "W": 84,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_soccer",
+      "t": "mood",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_jog",
+      "t": "impat",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "impat",
+        "delta": 0.025864661654135368,
+        "tStat": 0.779077920573437,
+        "d": 0.1820438598871371,
+        "p": 0.4359336874145787,
+        "conf": 56,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 35,
+        "nA": 38,
+        "rawBefore": 2.0285714285714285,
+        "rawAfter": 2.1578947368421053
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "impat",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_jog",
+        "t": "impat",
+        "delta": 0.10197802197802214,
+        "tStat": 3.0167450568046887,
+        "d": 0.6991299963619031,
+        "p": 0.0025551845673337237,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 42,
+        "lag": 14,
+        "nB": 35,
+        "nA": 39,
+        "rawBefore": 2.0285714285714285,
+        "rawAfter": 2.5384615384615383
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "impat",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "impat",
+        "delta": -0.014102564102564052,
+        "tStat": -0.23650818386227201,
+        "d": -0.0949437583793936,
+        "p": 0.8130384544596063,
+        "conf": 19,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 14,
+        "lag": 0,
+        "nB": 12,
+        "nA": 13,
+        "rawBefore": 1.9166666666666667,
+        "rawAfter": 1.8461538461538463
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "impat",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "impat",
+        "delta": 0.12200000000000011,
+        "tStat": 4.213400857436472,
+        "d": 0.7461702761787764,
+        "p": 0.00002517143431002289,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 84,
+        "lag": 0,
+        "nB": 48,
+        "nA": 75,
+        "rawBefore": 2.0833333333333335,
+        "rawAfter": 2.6933333333333334
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "impat",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "impat",
+        "delta": -0.028571428571428692,
+        "tStat": -0.4082482904638648,
+        "d": -0.2182178902359933,
+        "p": 0.6830914897867641,
+        "conf": 32,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 7,
+        "rawBefore": 1.7142857142857142,
+        "rawAfter": 1.5714285714285714
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "thirst",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.5604395604395604,
+        "tStat": 9.90393436655114,
+        "d": 2.3104174601567347,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 39,
+        "nA": 35,
+        "rawBefore": 0.3076923076923077,
+        "rawAfter": 1.4285714285714286
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "thirst",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.5083160083160083,
+        "tStat": 9.401619961944501,
+        "d": 2.158048998194199,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 14,
+        "nB": 39,
+        "nA": 37,
+        "rawBefore": 0.3076923076923077,
+        "rawAfter": 1.3243243243243243
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "thirst",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.6153846153846154,
+        "tStat": 6.275716324421889,
+        "d": 2.461538461538462,
+        "p": 3.4952352123696073e-10,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 14,
+        "lag": 0,
+        "nB": 13,
+        "nA": 13,
+        "rawBefore": 0.3076923076923077,
+        "rawAfter": 1.5384615384615385
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "thirst",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.565650038769708,
+        "tStat": 12.951259369242713,
+        "d": 2.3257835513928415,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 84,
+        "lag": 0,
+        "nB": 53,
+        "nA": 73,
+        "rawBefore": 0.32075471698113206,
+        "rawAfter": 1.452054794520548
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "thirst",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.5833333333333334,
+        "tStat": 4.120703583103495,
+        "d": 2.2199461523965462,
+        "p": 0.000037792835443362094,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 7,
+        "lag": 0,
+        "nB": 6,
+        "nA": 8,
+        "rawBefore": 0.3333333333333333,
+        "rawAfter": 1.5
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "prod",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "prod",
+        "delta": 0.16666666666666674,
+        "tStat": 1.1180339887498953,
+        "d": 0.645497224367903,
+        "p": 0.2635525756295065,
+        "conf": 74,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 1.3333333333333333,
+        "rawAfter": 1.6666666666666667
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "prod",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_jog",
+        "t": "prod",
+        "delta": 0.25,
+        "tStat": 1.8605210188381265,
+        "d": 1.0741723110591492,
+        "p": 0.0628117239873176,
+        "conf": 94,
+        "sig": "Possible",
+        "effect": "large",
+        "W": 42,
+        "lag": 14,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 1.3333333333333333,
+        "rawAfter": 1.8333333333333333
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "prod",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_jog",
+      "t": "prod",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "prod",
+        "delta": 0.16666666666666663,
+        "tStat": 1.516082933973787,
+        "d": 0.712917123572234,
+        "p": 0.12949843313550913,
+        "conf": 87,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 84,
+        "lag": 0,
+        "nB": 8,
+        "nA": 12,
+        "rawBefore": 1.5,
+        "rawAfter": 1.8333333333333333
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "prod",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_jog",
+      "t": "sleep",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "sleep",
+        "delta": -0.03491536149343444,
+        "tStat": -1.6364781344297186,
+        "d": -0.3548966657092411,
+        "p": 0.10173953544100778,
+        "conf": 90,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.509523809523809,
+        "rawAfter": 7.265116279069767
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "sleep",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_jog",
+        "t": "sleep",
+        "delta": -0.10767283657649118,
+        "tStat": -3.8988590824796496,
+        "d": -0.8436340319162786,
+        "p": 0.0000966854606341272,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 14,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.509523809523809,
+        "rawAfter": 6.755813953488371
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "sleep",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "sleep",
+        "delta": -0.11993197278911572,
+        "tStat": -4.4022363366712485,
+        "d": -1.6383655169945877,
+        "p": 0.000010722828392539796,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 14,
+        "lag": 0,
+        "nB": 14,
+        "nA": 15,
+        "rawBefore": 7.992857142857142,
+        "rawAfter": 7.153333333333333
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "sleep",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "sleep",
+        "delta": -0.1159753901560624,
+        "tStat": -6.251446250783968,
+        "d": -1.045946973333097,
+        "p": 4.0838954440403086e-10,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 84,
+        "lag": 0,
+        "nB": 56,
+        "nA": 85,
+        "rawBefore": 7.555357142857141,
+        "rawAfter": 6.743529411764702
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "sleep",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "sleep",
+        "delta": -0.1221938775510204,
+        "tStat": -3.4790925498172083,
+        "d": -1.8190806154015524,
+        "p": 0.0005032064633700983,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 8.042857142857143,
+        "rawAfter": 7.1875
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "head",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "head",
+        "delta": -0.027131782945736427,
+        "tStat": -0.3432966988819678,
+        "d": -0.0745086274487077,
+        "p": 0.7313753968510484,
+        "conf": 27,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.16666666666666666,
+        "rawAfter": 0.13953488372093023
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "head",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_jog",
+        "t": "head",
+        "delta": 0.0426356589147287,
+        "tStat": 0.49806219199674184,
+        "d": 0.10799694437064895,
+        "p": 0.6184402070301154,
+        "conf": 38,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 14,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.16666666666666666,
+        "rawAfter": 0.20930232558139536
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "head",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "head",
+        "delta": -0.014285714285714263,
+        "tStat": -0.09149259555753377,
+        "d": -0.03401614842041985,
+        "p": 0.9271010655390162,
+        "conf": 7,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 14,
+        "lag": 0,
+        "nB": 14,
+        "nA": 15,
+        "rawBefore": 0.21428571428571427,
+        "rawAfter": 0.2
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "head",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "head",
+        "delta": 0.12205882352941178,
+        "tStat": 1.8826983470787069,
+        "d": 0.31536540344595787,
+        "p": 0.05974113100569478,
+        "conf": 94,
+        "sig": "Possible",
+        "effect": "small",
+        "W": 84,
+        "lag": 0,
+        "nB": 56,
+        "nA": 85,
+        "rawBefore": 0.125,
+        "rawAfter": 0.24705882352941178
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "head",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "head",
+        "delta": 0.10714285714285715,
+        "tStat": 0.49319696191607193,
+        "d": 0.253546276418555,
+        "p": 0.6218734287594516,
+        "conf": 38,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.25
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "mood",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 12,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "mood",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_jog",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 14,
+        "nB": 12,
+        "nA": 10,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "mood",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 14,
+        "lag": 0,
+        "nB": 5,
+        "nA": 5,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "mood",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_jog",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 84,
+        "lag": 0,
+        "nB": 17,
+        "nA": 21,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_jog",
+      "t": "mood",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_proj",
+      "t": "impat",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.2672210672210674,
+        "tStat": 8.1992069698045,
+        "d": 1.8757406487227595,
+        "p": 2.220446049250313e-16,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 37,
+        "nA": 39,
+        "rawBefore": 1.945945945945946,
+        "rawAfter": 3.282051282051282
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "impat",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.2719219219219219,
+        "tStat": 7.7499042430713825,
+        "d": 1.8181331268046597,
+        "p": 9.325873406851315e-15,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 14,
+        "nB": 37,
+        "nA": 36,
+        "rawBefore": 1.945945945945946,
+        "rawAfter": 3.3055555555555554
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "impat",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.22857142857142848,
+        "tStat": 4.7852985872155696,
+        "d": 1.838429755933495,
+        "p": 0.0000017095041360271068,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 14,
+        "lag": 0,
+        "nB": 13,
+        "nA": 14,
+        "rawBefore": 2,
+        "rawAfter": 3.142857142857143
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "impat",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.24428104575163456,
+        "tStat": 8.936438660923695,
+        "d": 1.668480122730688,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 84,
+        "lag": 0,
+        "nB": 72,
+        "nA": 51,
+        "rawBefore": 2.013888888888889,
+        "rawAfter": 3.235294117647059
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "impat",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.1999999999999999,
+        "tStat": 2.690981105534712,
+        "d": 1.4348601079588779,
+        "p": 0.007124319316469396,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 7,
+        "lag": 0,
+        "nB": 6,
+        "nA": 8,
+        "rawBefore": 2,
+        "rawAfter": 3
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "thirst",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "thirst",
+        "delta": 0.06343843843843844,
+        "tStat": 0.9552274750308094,
+        "d": 0.2239504917397473,
+        "p": 0.33946265894744077,
+        "conf": 66,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 0,
+        "nB": 36,
+        "nA": 37,
+        "rawBefore": 1.3055555555555556,
+        "rawAfter": 1.4324324324324325
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "thirst",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_proj",
+        "t": "thirst",
+        "delta": 0.1036324786324786,
+        "tStat": 1.5713105554679057,
+        "d": 0.36466445193993274,
+        "p": 0.11611054735771043,
+        "conf": 88,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 36,
+        "nA": 39,
+        "rawBefore": 1.3055555555555556,
+        "rawAfter": 1.5128205128205128
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "thirst",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "thirst",
+        "delta": -0.023076923076923106,
+        "tStat": -0.2727899038620354,
+        "d": -0.11560095207052719,
+        "p": 0.7850148473104632,
+        "conf": 21,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 14,
+        "lag": 0,
+        "nB": 10,
+        "nA": 13,
+        "rawBefore": 1.2,
+        "rawAfter": 1.1538461538461537
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "thirst",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "thirst",
+        "delta": 0.3142138364779874,
+        "tStat": 5.741047843140111,
+        "d": 0.9961695346468736,
+        "p": 9.437246761834217e-9,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 84,
+        "lag": 0,
+        "nB": 75,
+        "nA": 53,
+        "rawBefore": 0.7866666666666666,
+        "rawAfter": 1.4150943396226414
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "thirst",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "thirst",
+        "delta": 0.06666666666666665,
+        "tStat": 0.4588314677411234,
+        "d": 0.2760262237369416,
+        "p": 0.6463552370374566,
+        "conf": 35,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 7,
+        "lag": 0,
+        "nB": 5,
+        "nA": 6,
+        "rawBefore": 1.2,
+        "rawAfter": 1.3333333333333333
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "prod",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "prod",
+        "delta": 0.25,
+        "tStat": 2.23606797749979,
+        "d": 1.2909944487358056,
+        "p": 0.02534723575089215,
+        "conf": 97,
+        "sig": "Likely",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 1.5,
+        "rawAfter": 2
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "prod",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_proj",
+        "t": "prod",
+        "delta": 0.16666666666666663,
+        "tStat": 1.1952286093343933,
+        "d": 0.690065559342354,
+        "p": 0.23199785207180268,
+        "conf": 77,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 42,
+        "lag": 14,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 1.5,
+        "rawAfter": 1.8333333333333333
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "prod",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_proj",
+      "t": "prod",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "prod",
+        "delta": 0.13888888888888884,
+        "tStat": 1.3192825054225206,
+        "d": 0.5747437083869036,
+        "p": 0.18707481715749852,
+        "conf": 81,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 84,
+        "lag": 0,
+        "nB": 12,
+        "nA": 9,
+        "rawBefore": 1.5,
+        "rawAfter": 1.7777777777777777
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "prod",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_proj",
+      "t": "sleep",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.18288245530770425,
+        "tStat": -9.038631792698812,
+        "d": -1.9594822728599863,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.447619047619048,
+        "rawAfter": 6.167441860465116
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "sleep",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.1283974054738174,
+        "tStat": -7.039335871869305,
+        "d": -1.5278973195524932,
+        "p": 1.944222560723574e-12,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 14,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.447619047619048,
+        "rawAfter": 6.548837209302327
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "sleep",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.3095918367346939,
+        "tStat": -10.687618432330792,
+        "d": -3.9613985083499945,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 14,
+        "lag": 0,
+        "nB": 14,
+        "nA": 15,
+        "rawBefore": 7.807142857142857,
+        "rawAfter": 5.64
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "sleep",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.15972789115646274,
+        "tStat": -9.57769680911766,
+        "d": -1.6392041458329019,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 84,
+        "lag": 0,
+        "nB": 84,
+        "nA": 60,
+        "rawBefore": 7.479761904761904,
+        "rawAfter": 6.3616666666666655
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "sleep",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.2994897959183674,
+        "tStat": -6.609427251202356,
+        "d": -3.3939520009833415,
+        "p": 3.878364296383552e-11,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 7.771428571428571,
+        "rawAfter": 5.675
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "head",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": 0.2292358803986711,
+        "tStat": 2.4792164617318972,
+        "d": 0.536866755928566,
+        "p": 0.013167157973776433,
+        "conf": 99,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.37209302325581395
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "head",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": 0.15946843853820597,
+        "tStat": 1.7819560149551765,
+        "d": 0.38598389668355576,
+        "p": 0.07475630719917348,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.3023255813953488
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "head",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": 0.3285714285714286,
+        "tStat": 2.2030004560086485,
+        "d": 0.8106434833777777,
+        "p": 0.027594621422768917,
+        "conf": 97,
+        "sig": "Likely",
+        "effect": "large",
+        "W": 14,
+        "lag": 0,
+        "nB": 14,
+        "nA": 15,
+        "rawBefore": 0.07142857142857142,
+        "rawAfter": 0.4
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "head",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": 0.15714285714285714,
+        "tStat": 2.2146835882345055,
+        "d": 0.38254568928844646,
+        "p": 0.02678169921482354,
+        "conf": 97,
+        "sig": "Likely",
+        "effect": "small",
+        "W": 84,
+        "lag": 0,
+        "nB": 84,
+        "nA": 60,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.3
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "head",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": -0.01785714285714285,
+        "tStat": -0.09407208683835967,
+        "d": -0.04879500364742664,
+        "p": 0.9250517723326013,
+        "conf": 7,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.125
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "mood",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 8,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "mood",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_proj",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 14,
+        "nB": 12,
+        "nA": 9,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "mood",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_proj",
+      "t": "mood",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_proj",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 84,
+        "lag": 0,
+        "nB": 25,
+        "nA": 11,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_proj",
+      "t": "mood",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "impat",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "impat",
+        "delta": -0.008049535603715241,
+        "tStat": -0.15919752637327678,
+        "d": -0.046159655805237954,
+        "p": 0.8735132344805381,
+        "conf": 13,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 38,
+        "nA": 17,
+        "rawBefore": 3.1578947368421053,
+        "rawAfter": 3.1176470588235294
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "impat",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_caf",
+        "t": "impat",
+        "delta": -0.0715789473684213,
+        "tStat": -0.8928879041636585,
+        "d": -0.41531433760716113,
+        "p": 0.37191714160533507,
+        "conf": 63,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 38,
+        "nA": 5,
+        "rawBefore": 3.1578947368421053,
+        "rawAfter": 2.8
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "impat",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "impat",
+        "delta": -0.08717948717948709,
+        "tStat": -1.3532262183968644,
+        "d": -0.5410038561765699,
+        "p": 0.17598349685375858,
+        "conf": 82,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 14,
+        "lag": 0,
+        "nB": 12,
+        "nA": 13,
+        "rawBefore": 3.6666666666666665,
+        "rawAfter": 3.230769230769231
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "impat",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "impat",
+        "delta": 0.11300309597523217,
+        "tStat": 2.3946536633249242,
+        "d": 0.6166377527883347,
+        "p": 0.016636055138786965,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 84,
+        "lag": 0,
+        "nB": 76,
+        "nA": 17,
+        "rawBefore": 2.5526315789473686,
+        "rawAfter": 3.1176470588235294
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "impat",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "impat",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 7,
+        "lag": 0,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 3.3333333333333335,
+        "rawAfter": 3.3333333333333335
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "thirst",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "thirst",
+        "delta": -0.017857142857142905,
+        "tStat": -0.26091889292232706,
+        "d": -0.07159924926194113,
+        "p": 0.7941551737011401,
+        "conf": 21,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 36,
+        "nA": 21,
+        "rawBefore": 1.4166666666666667,
+        "rawAfter": 1.380952380952381
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "thirst",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_caf",
+        "t": "thirst",
+        "delta": -0.08333333333333337,
+        "tStat": -0.9074852129730306,
+        "d": -0.3459163477751807,
+        "p": 0.3641502127941134,
+        "conf": 64,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 14,
+        "nB": 36,
+        "nA": 8,
+        "rawBefore": 1.4166666666666667,
+        "rawAfter": 1.25
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "thirst",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "thirst",
+        "delta": -0.07738095238095233,
+        "tStat": -0.7649280245200664,
+        "d": -0.30095204460252883,
+        "p": 0.4443142726390348,
+        "conf": 56,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 14,
+        "lag": 0,
+        "nB": 12,
+        "nA": 14,
+        "rawBefore": 1.5833333333333333,
+        "rawAfter": 1.4285714285714286
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "thirst",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "thirst",
+        "delta": 0.023809523809523836,
+        "tStat": 0.3708686934167993,
+        "d": 0.08799898467109357,
+        "p": 0.7107354535859698,
+        "conf": 29,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 84,
+        "lag": 0,
+        "nB": 72,
+        "nA": 21,
+        "rawBefore": 1.3333333333333333,
+        "rawAfter": 1.380952380952381
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "thirst",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "thirst",
+        "delta": -0.04761904761904767,
+        "tStat": -0.3261640365267215,
+        "d": -0.18122009407318765,
+        "p": 0.7443003865269073,
+        "conf": 26,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 7,
+        "lag": 0,
+        "nB": 6,
+        "nA": 7,
+        "rawBefore": 1.6666666666666667,
+        "rawAfter": 1.5714285714285714
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "prod",
+      "W": 42,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "prod",
+      "W": 42,
+      "lag": 14,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "prod",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "prod",
+      "W": 84,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "prod",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "sleep",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.09711623779946749,
+        "tStat": 4.091846457630416,
+        "d": 1.0155462941267053,
+        "p": 0.00004281814563134034,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 23,
+        "rawBefore": 6.2071428571428555,
+        "rawAfter": 6.8869565217391315
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "sleep",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.11009070294784568,
+        "tStat": 3.3967445955302744,
+        "d": 1.1379740435281027,
+        "p": 0.0006820294340554867,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 14,
+        "nB": 42,
+        "nA": 9,
+        "rawBefore": 6.2071428571428555,
+        "rawAfter": 6.977777777777778
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "sleep",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.055850340136054444,
+        "tStat": 2.1037173693080495,
+        "d": 0.7792915232145488,
+        "p": 0.03540298429964084,
+        "conf": 96,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 14,
+        "lag": 0,
+        "nB": 14,
+        "nA": 15,
+        "rawBefore": 6.435714285714285,
+        "rawAfter": 6.826666666666666
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "sleep",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.004599230996746306,
+        "tStat": 0.2049481516689512,
+        "d": 0.04108323854927696,
+        "p": 0.8376126909672694,
+        "conf": 16,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 84,
+        "lag": 0,
+        "nB": 84,
+        "nA": 23,
+        "rawBefore": 6.854761904761903,
+        "rawAfter": 6.8869565217391315
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "sleep",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.08086734693877556,
+        "tStat": 2.2458183635665674,
+        "d": 1.1511427671360632,
+        "p": 0.02471556541758435,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "large",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 6.271428571428571,
+        "rawAfter": 6.8374999999999995
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "head",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "head",
+        "delta": -0.25051759834368525,
+        "tStat": -2.3987071858590094,
+        "d": -0.590347227755335,
+        "p": 0.0164530516649406,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 23,
+        "rawBefore": 0.38095238095238093,
+        "rawAfter": 0.13043478260869565
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "head",
+      "W": 42,
+      "lag": 14,
+      "result": {
+        "ev": "ev_caf",
+        "t": "head",
+        "delta": -0.2698412698412698,
+        "tStat": -2.00584883318657,
+        "d": -0.6425787869436712,
+        "p": 0.044872240869228586,
+        "conf": 96,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 42,
+        "lag": 14,
+        "nB": 42,
+        "nA": 9,
+        "rawBefore": 0.38095238095238093,
+        "rawAfter": 0.1111111111111111
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "head",
+      "W": 14,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "head",
+        "delta": -0.22380952380952382,
+        "tStat": -1.3902854331090597,
+        "d": -0.5196012197226387,
+        "p": 0.16444233238724082,
+        "conf": 84,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 14,
+        "lag": 0,
+        "nB": 14,
+        "nA": 15,
+        "rawBefore": 0.35714285714285715,
+        "rawAfter": 0.13333333333333333
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "head",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "head",
+        "delta": -0.13146997929606627,
+        "tStat": -1.51964866965102,
+        "d": -0.33168582187372764,
+        "p": 0.12859934681551088,
+        "conf": 87,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 84,
+        "lag": 0,
+        "nB": 84,
+        "nA": 23,
+        "rawBefore": 0.2619047619047619,
+        "rawAfter": 0.13043478260869565
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "head",
+      "W": 7,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "head",
+        "delta": -0.30357142857142855,
+        "tStat": -1.277798247604809,
+        "d": -0.6698938453032356,
+        "p": 0.20132070981610029,
+        "conf": 80,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 7,
+        "lag": 0,
+        "nB": 7,
+        "nA": 8,
+        "rawBefore": 0.42857142857142855,
+        "rawAfter": 0.125
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "mood",
+      "W": 42,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 9,
+        "nA": 5,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "mood",
+      "W": 42,
+      "lag": 14,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "mood",
+      "W": 14,
+      "lag": 0,
+      "result": null
+    },
+    {
+      "ev": "ev_caf",
+      "t": "mood",
+      "W": 84,
+      "lag": 0,
+      "result": {
+        "ev": "ev_caf",
+        "t": "mood",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 84,
+        "lag": 0,
+        "nB": 20,
+        "nA": 5,
+        "rawBefore": "NaN",
+        "rawAfter": "NaN"
+      }
+    },
+    {
+      "ev": "ev_caf",
+      "t": "mood",
+      "W": 7,
+      "lag": 0,
+      "result": null
+    }
+  ],
+  "computeEventImpacts": {
+    "default": [
+      {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.5604395604395604,
+        "tStat": 9.90393436655114,
+        "d": 2.3104174601567347,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 39,
+        "nA": 35,
+        "rawBefore": 0.3076923076923077,
+        "rawAfter": 1.4285714285714286
+      },
+      {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.18288245530770425,
+        "tStat": -9.038631792698812,
+        "d": -1.9594822728599863,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.447619047619048,
+        "rawAfter": 6.167441860465116
+      },
+      {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.2672210672210674,
+        "tStat": 8.1992069698045,
+        "d": 1.8757406487227595,
+        "p": 2.220446049250313e-16,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 37,
+        "nA": 39,
+        "rawBefore": 1.945945945945946,
+        "rawAfter": 3.282051282051282
+      },
+      {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.09711623779946749,
+        "tStat": 4.091846457630416,
+        "d": 1.0155462941267053,
+        "p": 0.00004281814563134034,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 23,
+        "rawBefore": 6.2071428571428555,
+        "rawAfter": 6.8869565217391315
+      },
+      {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.16279069767441862,
+        "tStat": 2.8577380332470406,
+        "d": 0.6163156344279366,
+        "p": 0.0042668542423722755,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 0,
+        "rawAfter": 0.16279069767441862
+      },
+      {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": 0.2292358803986711,
+        "tStat": 2.4792164617318972,
+        "d": 0.536866755928566,
+        "p": 0.013167157973776433,
+        "conf": 99,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.37209302325581395
+      }
+    ],
+    "ungated": [
+      {
+        "ev": "ev_jog",
+        "t": "thirst",
+        "delta": 0.5604395604395604,
+        "tStat": 9.90393436655114,
+        "d": 2.3104174601567347,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 39,
+        "nA": 35,
+        "rawBefore": 0.3076923076923077,
+        "rawAfter": 1.4285714285714286
+      },
+      {
+        "ev": "ev_proj",
+        "t": "sleep",
+        "delta": -0.18288245530770425,
+        "tStat": -9.038631792698812,
+        "d": -1.9594822728599863,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.447619047619048,
+        "rawAfter": 6.167441860465116
+      },
+      {
+        "ev": "ev_proj",
+        "t": "impat",
+        "delta": 0.2672210672210674,
+        "tStat": 8.1992069698045,
+        "d": 1.8757406487227595,
+        "p": 2.220446049250313e-16,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 37,
+        "nA": 39,
+        "rawBefore": 1.945945945945946,
+        "rawAfter": 3.282051282051282
+      },
+      {
+        "ev": "ev_caf",
+        "t": "sleep",
+        "delta": 0.09711623779946749,
+        "tStat": 4.091846457630416,
+        "d": 1.0155462941267053,
+        "p": 0.00004281814563134034,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 23,
+        "rawBefore": 6.2071428571428555,
+        "rawAfter": 6.8869565217391315
+      },
+      {
+        "ev": "ev_soccer",
+        "t": "head",
+        "delta": 0.16279069767441862,
+        "tStat": 2.8577380332470406,
+        "d": 0.6163156344279366,
+        "p": 0.0042668542423722755,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 0,
+        "rawAfter": 0.16279069767441862
+      },
+      {
+        "ev": "ev_proj",
+        "t": "head",
+        "delta": 0.2292358803986711,
+        "tStat": 2.4792164617318972,
+        "d": 0.536866755928566,
+        "p": 0.013167157973776433,
+        "conf": 99,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.14285714285714285,
+        "rawAfter": 0.37209302325581395
+      },
+      {
+        "ev": "ev_caf",
+        "t": "head",
+        "delta": -0.25051759834368525,
+        "tStat": -2.3987071858590094,
+        "d": -0.590347227755335,
+        "p": 0.0164530516649406,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 23,
+        "rawBefore": 0.38095238095238093,
+        "rawAfter": 0.13043478260869565
+      },
+      {
+        "ev": "ev_proj",
+        "t": "prod",
+        "delta": 0.25,
+        "tStat": 2.23606797749979,
+        "d": 1.2909944487358056,
+        "p": 0.02534723575089215,
+        "conf": 97,
+        "sig": "Likely",
+        "effect": "large",
+        "W": 42,
+        "lag": 0,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 1.5,
+        "rawAfter": 2
+      },
+      {
+        "ev": "ev_jog",
+        "t": "sleep",
+        "delta": -0.03491536149343444,
+        "tStat": -1.6364781344297186,
+        "d": -0.3548966657092411,
+        "p": 0.10173953544100778,
+        "conf": 90,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 7.509523809523809,
+        "rawAfter": 7.265116279069767
+      },
+      {
+        "ev": "ev_jog",
+        "t": "prod",
+        "delta": 0.16666666666666674,
+        "tStat": 1.1180339887498953,
+        "d": 0.645497224367903,
+        "p": 0.2635525756295065,
+        "conf": 74,
+        "sig": "Weak",
+        "effect": "medium",
+        "W": 42,
+        "lag": 0,
+        "nB": 6,
+        "nA": 6,
+        "rawBefore": 1.3333333333333333,
+        "rawAfter": 1.6666666666666667
+      },
+      {
+        "ev": "ev_proj",
+        "t": "thirst",
+        "delta": 0.06343843843843844,
+        "tStat": 0.9552274750308094,
+        "d": 0.2239504917397473,
+        "p": 0.33946265894744077,
+        "conf": 66,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 0,
+        "nB": 36,
+        "nA": 37,
+        "rawBefore": 1.3055555555555556,
+        "rawAfter": 1.4324324324324325
+      },
+      {
+        "ev": "ev_jog",
+        "t": "impat",
+        "delta": 0.025864661654135368,
+        "tStat": 0.779077920573437,
+        "d": 0.1820438598871371,
+        "p": 0.4359336874145787,
+        "conf": 56,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 35,
+        "nA": 38,
+        "rawBefore": 2.0285714285714285,
+        "rawAfter": 2.1578947368421053
+      },
+      {
+        "ev": "ev_soccer",
+        "t": "thirst",
+        "delta": -0.05833333333333335,
+        "tStat": -0.7037750753998626,
+        "d": -0.23801195083015056,
+        "p": 0.4815727197622175,
+        "conf": 52,
+        "sig": "Weak",
+        "effect": "small",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 40,
+        "rawBefore": 0.4166666666666667,
+        "rawAfter": 0.3
+      },
+      {
+        "ev": "ev_soccer",
+        "t": "impat",
+        "delta": -0.019696969696969602,
+        "tStat": -0.4654831935369164,
+        "d": -0.15719243045812012,
+        "p": 0.6415855040395853,
+        "conf": 36,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 11,
+        "nA": 36,
+        "rawBefore": 2.1818181818181817,
+        "rawAfter": 2.0833333333333335
+      },
+      {
+        "ev": "ev_soccer",
+        "t": "sleep",
+        "delta": -0.014590254706533856,
+        "tStat": -0.45466693616559983,
+        "d": -0.1499696564584183,
+        "p": 0.649348917144517,
+        "conf": 35,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 12,
+        "nA": 43,
+        "rawBefore": 7.641666666666667,
+        "rawAfter": 7.539534883720929
+      },
+      {
+        "ev": "ev_jog",
+        "t": "head",
+        "delta": -0.027131782945736427,
+        "tStat": -0.3432966988819678,
+        "d": -0.0745086274487077,
+        "p": 0.7313753968510484,
+        "conf": 27,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 42,
+        "nA": 43,
+        "rawBefore": 0.16666666666666666,
+        "rawAfter": 0.13953488372093023
+      },
+      {
+        "ev": "ev_caf",
+        "t": "thirst",
+        "delta": -0.017857142857142905,
+        "tStat": -0.26091889292232706,
+        "d": -0.07159924926194113,
+        "p": 0.7941551737011401,
+        "conf": 21,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 36,
+        "nA": 21,
+        "rawBefore": 1.4166666666666667,
+        "rawAfter": 1.380952380952381
+      },
+      {
+        "ev": "ev_caf",
+        "t": "impat",
+        "delta": -0.008049535603715241,
+        "tStat": -0.15919752637327678,
+        "d": -0.046159655805237954,
+        "p": 0.8735132344805381,
+        "conf": 13,
+        "sig": "Weak",
+        "effect": "tiny",
+        "W": 42,
+        "lag": 0,
+        "nB": 38,
+        "nA": 17,
+        "rawBefore": 3.1578947368421053,
+        "rawAfter": 3.1176470588235294
+      }
+    ]
+  },
+  "pearsonPair": [
+    {
+      "a": "impat",
+      "b": "thirst",
+      "result": {
+        "r": 0.33600315380090695,
+        "n": 119,
+        "p": 0.00011399891919694483,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    },
+    {
+      "a": "impat",
+      "b": "prod",
+      "result": null
+    },
+    {
+      "a": "impat",
+      "b": "sleep",
+      "result": {
+        "r": -0.560789578494126,
+        "n": 133,
+        "p": 9.103828801926284e-15,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    },
+    {
+      "a": "impat",
+      "b": "head",
+      "result": {
+        "r": 0.2569233051419327,
+        "n": 133,
+        "p": 0.0023443172884332064,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    },
+    {
+      "a": "impat",
+      "b": "mood",
+      "result": {
+        "r": 0,
+        "n": 34,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak"
+      }
+    },
+    {
+      "a": "thirst",
+      "b": "prod",
+      "result": null
+    },
+    {
+      "a": "thirst",
+      "b": "sleep",
+      "result": {
+        "r": -0.3882892080418085,
+        "n": 139,
+        "p": 8.160955058400532e-7,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    },
+    {
+      "a": "thirst",
+      "b": "head",
+      "result": {
+        "r": 0.07690180100594393,
+        "n": 139,
+        "p": 0.3666394538388713,
+        "conf": 63,
+        "sig": "Weak"
+      }
+    },
+    {
+      "a": "thirst",
+      "b": "mood",
+      "result": {
+        "r": 0,
+        "n": 37,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak"
+      }
+    },
+    {
+      "a": "prod",
+      "b": "sleep",
+      "result": {
+        "r": -0.2986689999028627,
+        "n": 22,
+        "p": 0.16164245837250535,
+        "conf": 84,
+        "sig": "Weak"
+      }
+    },
+    {
+      "a": "prod",
+      "b": "head",
+      "result": {
+        "r": 0.11065666703449763,
+        "n": 22,
+        "p": 0.6185336644512422,
+        "conf": 38,
+        "sig": "Weak"
+      }
+    },
+    {
+      "a": "prod",
+      "b": "mood",
+      "result": null
+    },
+    {
+      "a": "sleep",
+      "b": "head",
+      "result": {
+        "r": -0.21522113802212206,
+        "n": 155,
+        "p": 0.006410380858491882,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    },
+    {
+      "a": "sleep",
+      "b": "mood",
+      "result": {
+        "r": 0,
+        "n": 40,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak"
+      }
+    },
+    {
+      "a": "head",
+      "b": "mood",
+      "result": {
+        "r": 0,
+        "n": 40,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak"
+      }
+    }
+  ],
+  "connectionFor": [
+    {
+      "a": "sleep",
+      "b": "impat",
+      "result": {
+        "a": "sleep",
+        "b": "impat",
+        "r": -0.560789578494126,
+        "n": 133,
+        "p": 9.103828801926284e-15,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    },
+    {
+      "a": "head",
+      "b": "thirst",
+      "result": {
+        "a": "head",
+        "b": "thirst",
+        "r": 0.07690180100594393,
+        "n": 139,
+        "p": 0.3666394538388713,
+        "conf": 63,
+        "sig": "Weak"
+      }
+    }
+  ],
+  "computeConnections": {
+    "default": [
+      {
+        "a": "impat",
+        "b": "sleep",
+        "r": -0.560789578494126,
+        "n": 133,
+        "p": 9.103828801926284e-15,
+        "conf": 99,
+        "sig": "Strong"
+      },
+      {
+        "a": "thirst",
+        "b": "sleep",
+        "r": -0.3882892080418085,
+        "n": 139,
+        "p": 8.160955058400532e-7,
+        "conf": 99,
+        "sig": "Strong"
+      },
+      {
+        "a": "impat",
+        "b": "thirst",
+        "r": 0.33600315380090695,
+        "n": 119,
+        "p": 0.00011399891919694483,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    ],
+    "uncapped": [
+      {
+        "a": "impat",
+        "b": "sleep",
+        "r": -0.560789578494126,
+        "n": 133,
+        "p": 9.103828801926284e-15,
+        "conf": 99,
+        "sig": "Strong"
+      },
+      {
+        "a": "thirst",
+        "b": "sleep",
+        "r": -0.3882892080418085,
+        "n": 139,
+        "p": 8.160955058400532e-7,
+        "conf": 99,
+        "sig": "Strong"
+      },
+      {
+        "a": "impat",
+        "b": "thirst",
+        "r": 0.33600315380090695,
+        "n": 119,
+        "p": 0.00011399891919694483,
+        "conf": 99,
+        "sig": "Strong"
+      }
+    ]
+  },
+  "weekdayPattern": [
+    {
+      "t": "impat",
+      "result": {
+        "t": "impat",
+        "hi": 5,
+        "lo": 6,
+        "spread": 0.17999999999999988,
+        "avgs": [
+          0.4222222222222222,
+          0.5368421052631579,
+          0.5454545454545456,
+          0.5111111111111112,
+          0.5523809523809524,
+          0.5599999999999999,
+          0.38000000000000006
+        ]
+      }
+    },
+    {
+      "t": "thirst",
+      "result": {
+        "t": "thirst",
+        "hi": 3,
+        "lo": 6,
+        "spread": 0.19999999999999996,
+        "avgs": [
+          0.5,
+          0.4473684210526316,
+          0.5238095238095238,
+          0.6,
+          0.5526315789473685,
+          0.47619047619047616,
+          0.4
+        ]
+      }
+    },
+    {
+      "t": "prod",
+      "result": null
+    },
+    {
+      "t": "sleep",
+      "result": {
+        "t": "sleep",
+        "hi": 6,
+        "lo": 1,
+        "spread": 0.14090909090909076,
+        "avgs": [
+          0.6532467532467533,
+          0.5324675324675325,
+          0.5596273291925467,
+          0.5597402597402598,
+          0.5331168831168832,
+          0.5422077922077922,
+          0.6733766233766233
+        ]
+      }
+    },
+    {
+      "t": "head",
+      "result": {
+        "t": "head",
+        "hi": 1,
+        "lo": 3,
+        "spread": 0.2727272727272727,
+        "avgs": [
+          0.3181818181818182,
+          0.36363636363636365,
+          0.17391304347826086,
+          0.09090909090909091,
+          0.09090909090909091,
+          0.18181818181818182,
+          0.13636363636363635
+        ]
+      }
+    },
+    {
+      "t": "mood",
+      "result": null
+    }
+  ],
+  "trendPattern": [
+    {
+      "t": "impat",
+      "result": null
+    },
+    {
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "t": "prod",
+      "result": null
+    },
+    {
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "t": "head",
+      "result": {
+        "t": "head",
+        "delta": -0.2,
+        "rawRecent": 0.2,
+        "rawPrior": 0.4
+      }
+    },
+    {
+      "t": "mood",
+      "result": null
+    }
+  ],
+  "computePatterns": [
+    {
+      "sub": "weekday",
+      "t": "head",
+      "hi": 1,
+      "lo": 3,
+      "spread": 0.2727272727272727,
+      "avgs": [
+        0.3181818181818182,
+        0.36363636363636365,
+        0.17391304347826086,
+        0.09090909090909091,
+        0.09090909090909091,
+        0.18181818181818182,
+        0.13636363636363635
+      ],
+      "score": 0.2727272727272727
+    },
+    {
+      "sub": "trend",
+      "t": "head",
+      "delta": -0.2,
+      "rawRecent": 0.2,
+      "rawPrior": 0.4,
+      "score": 0.2
+    },
+    {
+      "sub": "weekday",
+      "t": "thirst",
+      "hi": 3,
+      "lo": 6,
+      "spread": 0.19999999999999996,
+      "avgs": [
+        0.5,
+        0.4473684210526316,
+        0.5238095238095238,
+        0.6,
+        0.5526315789473685,
+        0.47619047619047616,
+        0.4
+      ],
+      "score": 0.19999999999999996
+    },
+    {
+      "sub": "weekday",
+      "t": "impat",
+      "hi": 5,
+      "lo": 6,
+      "spread": 0.17999999999999988,
+      "avgs": [
+        0.4222222222222222,
+        0.5368421052631579,
+        0.5454545454545456,
+        0.5111111111111112,
+        0.5523809523809524,
+        0.5599999999999999,
+        0.38000000000000006
+      ],
+      "score": 0.17999999999999988
+    }
+  ],
+  "tagFactor": [
+    {
+      "tag": "work",
+      "t": "impat",
+      "result": {
+        "tag": "work",
+        "t": "impat",
+        "delta": 0.09853881278538823,
+        "tStat": 3.1964175371033026,
+        "d": 0.558683172505406,
+        "p": 0.0013915846402086096,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 73,
+        "nO": 60,
+        "rawWith": 2.7260273972602738,
+        "rawWithout": 2.2333333333333334
+      }
+    },
+    {
+      "tag": "work",
+      "t": "thirst",
+      "result": {
+        "tag": "work",
+        "t": "thirst",
+        "delta": 0.1008499170812604,
+        "tStat": 1.648168149810584,
+        "d": 0.2803778748334673,
+        "p": 0.09931814096902469,
+        "conf": 90,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 72,
+        "nO": 67,
+        "rawWith": 1.0972222222222223,
+        "rawWithout": 0.8955223880597015
+      }
+    },
+    {
+      "tag": "work",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "work",
+      "t": "sleep",
+      "result": {
+        "tag": "work",
+        "t": "sleep",
+        "delta": -0.09594768746121929,
+        "tStat": -5.206572467200157,
+        "d": -0.8378984837823313,
+        "p": 1.9272983808882316e-7,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 82,
+        "nO": 73,
+        "rawWith": 6.736585365853654,
+        "rawWithout": 7.408219178082188
+      }
+    },
+    {
+      "tag": "work",
+      "t": "head",
+      "result": {
+        "tag": "work",
+        "t": "head",
+        "delta": 0.0033411293017039934,
+        "tStat": 0.05223274833986891,
+        "d": 0.008403635222071902,
+        "p": 0.9583431031840353,
+        "conf": 4,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 82,
+        "nO": 73,
+        "rawWith": 0.1951219512195122,
+        "rawWithout": 0.1917808219178082
+      }
+    },
+    {
+      "tag": "home",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "home",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "home",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "home",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "home",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "travel",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "travel",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "travel",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "travel",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "travel",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "social",
+      "t": "impat",
+      "result": {
+        "tag": "social",
+        "t": "impat",
+        "delta": -0.09853107344632717,
+        "tStat": -2.212718088140055,
+        "d": -0.5750598279103929,
+        "p": 0.026916995936403065,
+        "conf": 97,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 15,
+        "nO": 118,
+        "rawWith": 2.066666666666667,
+        "rawWithout": 2.559322033898305
+      }
+    },
+    {
+      "tag": "social",
+      "t": "thirst",
+      "result": {
+        "tag": "social",
+        "t": "thirst",
+        "delta": -0.21189024390243905,
+        "tStat": -2.006571123690515,
+        "d": -0.5614576958911495,
+        "p": 0.04479521075717163,
+        "conf": 96,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 16,
+        "nO": 123,
+        "rawWith": 0.625,
+        "rawWithout": 1.048780487804878
+      }
+    },
+    {
+      "tag": "social",
+      "t": "prod",
+      "result": {
+        "tag": "social",
+        "t": "prod",
+        "delta": 0.05714285714285705,
+        "tStat": 0.5052911526399105,
+        "d": 0.22966770070528542,
+        "p": 0.6133543473892562,
+        "conf": 39,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 7,
+        "nO": 15,
+        "rawWith": 1.7142857142857142,
+        "rawWithout": 1.6
+      }
+    },
+    {
+      "tag": "social",
+      "t": "sleep",
+      "result": {
+        "tag": "social",
+        "t": "sleep",
+        "delta": 0.11536322558220369,
+        "tStat": 3.695136905463781,
+        "d": 0.9488170870298163,
+        "p": 0.0002198297949334016,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 7.7666666666666675,
+        "rawWithout": 6.95912408759124
+      }
+    },
+    {
+      "tag": "social",
+      "t": "head",
+      "result": {
+        "tag": "social",
+        "t": "head",
+        "delta": 0.032441200324412,
+        "tStat": 0.3052128961809288,
+        "d": 0.07892542972426596,
+        "p": 0.7602041483407422,
+        "conf": 24,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 0.2222222222222222,
+        "rawWithout": 0.1897810218978102
+      }
+    },
+    {
+      "tag": "alone",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "alone",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "alone",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "alone",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "alone",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "poorsleep",
+      "t": "impat",
+      "result": {
+        "tag": "poorsleep",
+        "t": "impat",
+        "delta": 0.21088888888888951,
+        "tStat": 6.16611121707456,
+        "d": 1.3312262633520089,
+        "p": 7.027012305371727e-10,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 25,
+        "nO": 108,
+        "rawWith": 3.36,
+        "rawWithout": 2.3055555555555554
+      }
+    },
+    {
+      "tag": "poorsleep",
+      "t": "thirst",
+      "result": {
+        "tag": "poorsleep",
+        "t": "thirst",
+        "delta": 0.15108695652173915,
+        "tStat": 2.3429788174576007,
+        "d": 0.4659134457478079,
+        "p": 0.019130430622657624,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "small",
+        "nW": 24,
+        "nO": 115,
+        "rawWith": 1.25,
+        "rawWithout": 0.9478260869565217
+      }
+    },
+    {
+      "tag": "poorsleep",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "poorsleep",
+      "t": "sleep",
+      "result": {
+        "tag": "poorsleep",
+        "t": "sleep",
+        "delta": -0.23147734788359803,
+        "tStat": -16.45506112213936,
+        "d": -2.9863008337380266,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 27,
+        "nO": 128,
+        "rawWith": 5.714814814814815,
+        "rawWithout": 7.335156249999996
+      }
+    },
+    {
+      "tag": "poorsleep",
+      "t": "head",
+      "result": {
+        "tag": "poorsleep",
+        "t": "head",
+        "delta": 0.3038194444444444,
+        "tStat": 2.9723081430280947,
+        "d": 0.6986557440349374,
+        "p": 0.002955836714829685,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 27,
+        "nO": 128,
+        "rawWith": 0.4444444444444444,
+        "rawWithout": 0.140625
+      }
+    },
+    {
+      "tag": "tired",
+      "t": "impat",
+      "result": {
+        "tag": "tired",
+        "t": "impat",
+        "delta": 0.07332657200811415,
+        "tStat": 1.714098404502907,
+        "d": 0.4239144989234461,
+        "p": 0.08651058854788918,
+        "conf": 91,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 17,
+        "nO": 116,
+        "rawWith": 2.823529411764706,
+        "rawWithout": 2.456896551724138
+      }
+    },
+    {
+      "tag": "tired",
+      "t": "thirst",
+      "result": {
+        "tag": "tired",
+        "t": "thirst",
+        "delta": 0.12764003673094587,
+        "tStat": 1.7516468766052862,
+        "d": 0.3916850684148888,
+        "p": 0.07983446224440516,
+        "conf": 92,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 18,
+        "nO": 121,
+        "rawWith": 1.2222222222222223,
+        "rawWithout": 0.9669421487603306
+      }
+    },
+    {
+      "tag": "tired",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "tired",
+      "t": "sleep",
+      "result": {
+        "tag": "tired",
+        "t": "sleep",
+        "delta": -0.07031180893409994,
+        "tStat": -5.70790068469736,
+        "d": -0.7550296096435033,
+        "p": 1.147100792131539e-8,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 19,
+        "nO": 136,
+        "rawWith": 6.621052631578948,
+        "rawWithout": 7.113235294117647
+      }
+    },
+    {
+      "tag": "tired",
+      "t": "head",
+      "result": {
+        "tag": "tired",
+        "t": "head",
+        "delta": -0.04063467492260062,
+        "tStat": -0.4390559683994544,
+        "d": -0.10480567479548837,
+        "p": 0.6606210448911081,
+        "conf": 34,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 19,
+        "nO": 136,
+        "rawWith": 0.15789473684210525,
+        "rawWithout": 0.19852941176470587
+      }
+    },
+    {
+      "tag": "pain",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "pain",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "pain",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "pain",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "pain",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "sick",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "sick",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "sick",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "sick",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "sick",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "stressed",
+      "t": "impat",
+      "result": {
+        "tag": "stressed",
+        "t": "impat",
+        "delta": 0.25807096451774203,
+        "tStat": 11.339270369714438,
+        "d": 1.9902465318948341,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 46,
+        "nO": 87,
+        "rawWith": 3.347826086956522,
+        "rawWithout": 2.057471264367816
+      }
+    },
+    {
+      "tag": "stressed",
+      "t": "thirst",
+      "result": {
+        "tag": "stressed",
+        "t": "thirst",
+        "delta": 0.19952153110047843,
+        "tStat": 3.4140851952931763,
+        "d": 0.5945817337140163,
+        "p": 0.0006400667292991713,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 44,
+        "nO": 95,
+        "rawWith": 1.2727272727272727,
+        "rawWithout": 0.8736842105263158
+      }
+    },
+    {
+      "tag": "stressed",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "stressed",
+      "t": "sleep",
+      "result": {
+        "tag": "stressed",
+        "t": "sleep",
+        "delta": -0.1338200934579437,
+        "tStat": -7.136680085317446,
+        "d": -1.2423162969049149,
+        "p": 9.627854069549358e-13,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 6.40625,
+        "rawWithout": 7.342990654205608
+      }
+    },
+    {
+      "tag": "stressed",
+      "t": "head",
+      "result": {
+        "tag": "stressed",
+        "t": "head",
+        "delta": 0.14213395638629286,
+        "tStat": 1.9001207283443207,
+        "d": 0.34504767669263653,
+        "p": 0.057417146250547724,
+        "conf": 94,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 0.2916666666666667,
+        "rawWithout": 0.14953271028037382
+      }
+    },
+    {
+      "tag": "calm",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "calm",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "calm",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "calm",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "calm",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "sad",
+      "t": "impat",
+      "result": {
+        "tag": "sad",
+        "t": "impat",
+        "delta": 0.22784602784602853,
+        "tStat": 7.591387352561418,
+        "d": 1.5620983693806016,
+        "p": 3.197442310920451e-14,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 22,
+        "nO": 111,
+        "rawWith": 3.4545454545454546,
+        "rawWithout": 2.315315315315315
+      }
+    },
+    {
+      "tag": "sad",
+      "t": "thirst",
+      "result": {
+        "tag": "sad",
+        "t": "thirst",
+        "delta": 0.12764003673094587,
+        "tStat": 1.7516468766052857,
+        "d": 0.3916850684148888,
+        "p": 0.07983446224440538,
+        "conf": 92,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 18,
+        "nO": 121,
+        "rawWith": 1.2222222222222223,
+        "rawWithout": 0.9669421487603306
+      }
+    },
+    {
+      "tag": "sad",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "sad",
+      "t": "sleep",
+      "result": {
+        "tag": "sad",
+        "t": "sleep",
+        "delta": -0.11929499072356209,
+        "tStat": -4.823329080941052,
+        "d": -1.0625199126787277,
+        "p": 0.0000014136860695401765,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 22,
+        "nO": 133,
+        "rawWith": 6.336363636363638,
+        "rawWithout": 7.17142857142857
+      }
+    },
+    {
+      "tag": "sad",
+      "t": "head",
+      "result": {
+        "tag": "sad",
+        "t": "head",
+        "delta": 0.1982228298017772,
+        "tStat": 1.8046277980020924,
+        "d": 0.45384638871941385,
+        "p": 0.07113283879068266,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 22,
+        "nO": 133,
+        "rawWith": 0.36363636363636365,
+        "rawWithout": 0.16541353383458646
+      }
+    },
+    {
+      "tag": "anxious",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "anxious",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "anxious",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "anxious",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "anxious",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "happy",
+      "t": "impat",
+      "result": {
+        "tag": "happy",
+        "t": "impat",
+        "delta": -0.3149606299212593,
+        "tStat": -20.43438789839576,
+        "d": -2.564335062258671,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 6,
+        "nO": 127,
+        "rawWith": 1,
+        "rawWithout": 2.574803149606299
+      }
+    },
+    {
+      "tag": "happy",
+      "t": "thirst",
+      "result": {
+        "tag": "happy",
+        "t": "thirst",
+        "delta": -0.08709273182957394,
+        "tStat": -0.5553555153294394,
+        "d": -0.23601835738266996,
+        "p": 0.5786514544820276,
+        "conf": 42,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 6,
+        "nO": 133,
+        "rawWith": 0.8333333333333334,
+        "rawWithout": 1.0075187969924813
+      }
+    },
+    {
+      "tag": "happy",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "happy",
+      "t": "sleep",
+      "result": {
+        "tag": "happy",
+        "t": "sleep",
+        "delta": 0.12093320549696407,
+        "tStat": 5.235700418940968,
+        "d": 1.2789173246715515,
+        "p": 1.6468420138693318e-7,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 6,
+        "nO": 149,
+        "rawWith": 7.866666666666667,
+        "rawWithout": 7.020134228187918
+      }
+    },
+    {
+      "tag": "happy",
+      "t": "head",
+      "result": {
+        "tag": "happy",
+        "t": "head",
+        "delta": -0.20134228187919462,
+        "tStat": -6.108266887567031,
+        "d": -0.707684800440944,
+        "p": 1.0110703385635134e-9,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 6,
+        "nO": 149,
+        "rawWith": 0,
+        "rawWithout": 0.20134228187919462
+      }
+    },
+    {
+      "tag": "exercise",
+      "t": "impat",
+      "result": {
+        "tag": "exercise",
+        "t": "impat",
+        "delta": -0.04578811369508984,
+        "tStat": -1.2754610923173546,
+        "d": -0.24400407719476186,
+        "p": 0.20214622446642405,
+        "conf": 80,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 43,
+        "nO": 90,
+        "rawWith": 2.3488372093023258,
+        "rawWithout": 2.577777777777778
+      }
+    },
+    {
+      "tag": "exercise",
+      "t": "thirst",
+      "result": {
+        "tag": "exercise",
+        "t": "thirst",
+        "delta": -0.016626794258373212,
+        "tStat": -0.23938555668018668,
+        "d": -0.044717544117886934,
+        "p": 0.8108067284546507,
+        "conf": 19,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 44,
+        "nO": 95,
+        "rawWith": 0.9772727272727273,
+        "rawWithout": 1.0105263157894737
+      }
+    },
+    {
+      "tag": "exercise",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "exercise",
+      "t": "sleep",
+      "result": {
+        "tag": "exercise",
+        "t": "sleep",
+        "delta": 0.03776980418335518,
+        "tStat": 1.8121679812212113,
+        "d": 0.31091727249162526,
+        "p": 0.06996013580243199,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 7.235416666666666,
+        "rawWithout": 6.971028037383177
+      }
+    },
+    {
+      "tag": "exercise",
+      "t": "head",
+      "result": {
+        "tag": "exercise",
+        "t": "head",
+        "delta": 0.08177570093457945,
+        "tStat": 1.122280028202172,
+        "d": 0.20048897341776584,
+        "p": 0.2617434956208886,
+        "conf": 74,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 0.25,
+        "rawWithout": 0.16822429906542055
+      }
+    },
+    {
+      "tag": "caffeine",
+      "t": "impat",
+      "result": {
+        "tag": "caffeine",
+        "t": "impat",
+        "delta": -0.05374149659864014,
+        "tStat": -1.6577524414909917,
+        "d": -0.2976494645728796,
+        "p": 0.09736740885577211,
+        "conf": 90,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 84,
+        "nO": 49,
+        "rawWith": 2.4047619047619047,
+        "rawWithout": 2.673469387755102
+      }
+    },
+    {
+      "tag": "caffeine",
+      "t": "thirst",
+      "result": {
+        "tag": "caffeine",
+        "t": "thirst",
+        "delta": -0.09148749451513821,
+        "tStat": -1.518540277996722,
+        "d": -0.25963368318181285,
+        "p": 0.12887830233168884,
+        "conf": 87,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 86,
+        "nO": 53,
+        "rawWith": 0.9302325581395349,
+        "rawWithout": 1.1132075471698113
+      }
+    },
+    {
+      "tag": "caffeine",
+      "t": "prod",
+      "result": {
+        "tag": "caffeine",
+        "t": "prod",
+        "delta": -0.033333333333333326,
+        "tStat": -0.30794088102571976,
+        "d": -0.13213749452868193,
+        "p": 0.758127455340365,
+        "conf": 24,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 10,
+        "nO": 12,
+        "rawWith": 1.6,
+        "rawWithout": 1.6666666666666667
+      }
+    },
+    {
+      "tag": "caffeine",
+      "t": "sleep",
+      "result": {
+        "tag": "caffeine",
+        "t": "sleep",
+        "delta": 0.012848173800388829,
+        "tStat": 0.6275682791091685,
+        "d": 0.10336584218811318,
+        "p": 0.5302866805612982,
+        "conf": 47,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 94,
+        "nO": 61,
+        "rawWith": 7.088297872340426,
+        "rawWithout": 6.998360655737704
+      }
+    },
+    {
+      "tag": "caffeine",
+      "t": "head",
+      "result": {
+        "tag": "caffeine",
+        "t": "head",
+        "delta": -0.059295430763864676,
+        "tStat": -0.8872873540127746,
+        "d": -0.14765361657210632,
+        "p": 0.37492414447775735,
+        "conf": 63,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 94,
+        "nO": 61,
+        "rawWith": 0.1702127659574468,
+        "rawWithout": 0.22950819672131148
+      }
+    },
+    {
+      "tag": "alcohol",
+      "t": "impat",
+      "result": {
+        "tag": "alcohol",
+        "t": "impat",
+        "delta": -0.12906336088154213,
+        "tStat": -2.369874632386448,
+        "d": -0.7195067313185403,
+        "p": 0.017794090986569477,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 12,
+        "nO": 121,
+        "rawWith": 1.9166666666666667,
+        "rawWithout": 2.56198347107438
+      }
+    },
+    {
+      "tag": "alcohol",
+      "t": "thirst",
+      "result": {
+        "tag": "alcohol",
+        "t": "thirst",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 13,
+        "nO": 126,
+        "rawWith": 1,
+        "rawWithout": 1
+      }
+    },
+    {
+      "tag": "alcohol",
+      "t": "prod",
+      "result": {
+        "tag": "alcohol",
+        "t": "prod",
+        "delta": 0.05833333333333335,
+        "tStat": 0.5473672395582644,
+        "d": 0.233687674210717,
+        "p": 0.5841264060391054,
+        "conf": 42,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 10,
+        "nO": 12,
+        "rawWith": 1.7,
+        "rawWithout": 1.5833333333333333
+      }
+    },
+    {
+      "tag": "alcohol",
+      "t": "sleep",
+      "result": {
+        "tag": "alcohol",
+        "t": "sleep",
+        "delta": 0.10610797510493564,
+        "tStat": 4.3810658025363285,
+        "d": 1.0135117723926863,
+        "p": 0.000011819413209046559,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 14,
+        "nO": 141,
+        "rawWith": 7.7285714285714295,
+        "rawWithout": 6.985815602836879
+      }
+    },
+    {
+      "tag": "alcohol",
+      "t": "head",
+      "result": {
+        "tag": "alcohol",
+        "t": "head",
+        "delta": 0.022796352583586615,
+        "tStat": 0.1922719600565772,
+        "d": 0.05551458934050231,
+        "p": 0.8475292189569896,
+        "conf": 15,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 14,
+        "nO": 141,
+        "rawWith": 0.21428571428571427,
+        "rawWithout": 0.19148936170212766
+      }
+    },
+    {
+      "tag": "screen",
+      "t": "impat",
+      "result": null
+    },
+    {
+      "tag": "screen",
+      "t": "thirst",
+      "result": null
+    },
+    {
+      "tag": "screen",
+      "t": "prod",
+      "result": null
+    },
+    {
+      "tag": "screen",
+      "t": "sleep",
+      "result": null
+    },
+    {
+      "tag": "screen",
+      "t": "head",
+      "result": null
+    },
+    {
+      "tag": "outdoors",
+      "t": "impat",
+      "result": {
+        "tag": "outdoors",
+        "t": "impat",
+        "delta": -0.10032051282051224,
+        "tStat": -2.3813145123927963,
+        "d": -0.5931970833244663,
+        "p": 0.017250954490711123,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 16,
+        "nO": 117,
+        "rawWith": 2.0625,
+        "rawWithout": 2.5641025641025643
+      }
+    },
+    {
+      "tag": "outdoors",
+      "t": "thirst",
+      "result": {
+        "tag": "outdoors",
+        "t": "thirst",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 15,
+        "nO": 124,
+        "rawWith": 1,
+        "rawWithout": 1
+      }
+    },
+    {
+      "tag": "outdoors",
+      "t": "prod",
+      "result": {
+        "tag": "outdoors",
+        "t": "prod",
+        "delta": 0.16190476190476188,
+        "tStat": 1.6570586080171696,
+        "d": 0.7155912764012515,
+        "p": 0.09750759161448297,
+        "conf": 90,
+        "sig": "Possible",
+        "effect": "medium",
+        "nW": 7,
+        "nO": 15,
+        "rawWith": 1.8571428571428572,
+        "rawWithout": 1.5333333333333334
+      }
+    },
+    {
+      "tag": "outdoors",
+      "t": "sleep",
+      "result": {
+        "tag": "outdoors",
+        "t": "sleep",
+        "delta": 0.05789595643610246,
+        "tStat": 1.8331293311874692,
+        "d": 0.4653316989080654,
+        "p": 0.06678322422841765,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 7.411111111111111,
+        "rawWithout": 7.005839416058394
+      }
+    },
+    {
+      "tag": "outdoors",
+      "t": "head",
+      "result": {
+        "tag": "outdoors",
+        "t": "head",
+        "delta": 0.09529602595296027,
+        "tStat": 0.8391015829181083,
+        "d": 0.22377809499960952,
+        "p": 0.4014122081854141,
+        "conf": 60,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 0.2777777777777778,
+        "rawWithout": 0.18248175182481752
+      }
+    }
+  ],
+  "computeTagFactors": {
+    "default": [
+      {
+        "tag": "poorsleep",
+        "t": "sleep",
+        "delta": -0.23147734788359803,
+        "tStat": -16.45506112213936,
+        "d": -2.9863008337380266,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 27,
+        "nO": 128,
+        "rawWith": 5.714814814814815,
+        "rawWithout": 7.335156249999996
+      },
+      {
+        "tag": "stressed",
+        "t": "impat",
+        "delta": 0.25807096451774203,
+        "tStat": 11.339270369714438,
+        "d": 1.9902465318948341,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 46,
+        "nO": 87,
+        "rawWith": 3.347826086956522,
+        "rawWithout": 2.057471264367816
+      },
+      {
+        "tag": "sad",
+        "t": "impat",
+        "delta": 0.22784602784602853,
+        "tStat": 7.591387352561418,
+        "d": 1.5620983693806016,
+        "p": 3.197442310920451e-14,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 22,
+        "nO": 111,
+        "rawWith": 3.4545454545454546,
+        "rawWithout": 2.315315315315315
+      },
+      {
+        "tag": "stressed",
+        "t": "sleep",
+        "delta": -0.1338200934579437,
+        "tStat": -7.136680085317446,
+        "d": -1.2423162969049149,
+        "p": 9.627854069549358e-13,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 6.40625,
+        "rawWithout": 7.342990654205608
+      },
+      {
+        "tag": "poorsleep",
+        "t": "impat",
+        "delta": 0.21088888888888951,
+        "tStat": 6.16611121707456,
+        "d": 1.3312262633520089,
+        "p": 7.027012305371727e-10,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 25,
+        "nO": 108,
+        "rawWith": 3.36,
+        "rawWithout": 2.3055555555555554
+      },
+      {
+        "tag": "tired",
+        "t": "sleep",
+        "delta": -0.07031180893409994,
+        "tStat": -5.70790068469736,
+        "d": -0.7550296096435033,
+        "p": 1.147100792131539e-8,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 19,
+        "nO": 136,
+        "rawWith": 6.621052631578948,
+        "rawWithout": 7.113235294117647
+      }
+    ],
+    "ungated": [
+      {
+        "tag": "poorsleep",
+        "t": "sleep",
+        "delta": -0.23147734788359803,
+        "tStat": -16.45506112213936,
+        "d": -2.9863008337380266,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 27,
+        "nO": 128,
+        "rawWith": 5.714814814814815,
+        "rawWithout": 7.335156249999996
+      },
+      {
+        "tag": "stressed",
+        "t": "impat",
+        "delta": 0.25807096451774203,
+        "tStat": 11.339270369714438,
+        "d": 1.9902465318948341,
+        "p": 0,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 46,
+        "nO": 87,
+        "rawWith": 3.347826086956522,
+        "rawWithout": 2.057471264367816
+      },
+      {
+        "tag": "sad",
+        "t": "impat",
+        "delta": 0.22784602784602853,
+        "tStat": 7.591387352561418,
+        "d": 1.5620983693806016,
+        "p": 3.197442310920451e-14,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 22,
+        "nO": 111,
+        "rawWith": 3.4545454545454546,
+        "rawWithout": 2.315315315315315
+      },
+      {
+        "tag": "stressed",
+        "t": "sleep",
+        "delta": -0.1338200934579437,
+        "tStat": -7.136680085317446,
+        "d": -1.2423162969049149,
+        "p": 9.627854069549358e-13,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 6.40625,
+        "rawWithout": 7.342990654205608
+      },
+      {
+        "tag": "poorsleep",
+        "t": "impat",
+        "delta": 0.21088888888888951,
+        "tStat": 6.16611121707456,
+        "d": 1.3312262633520089,
+        "p": 7.027012305371727e-10,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 25,
+        "nO": 108,
+        "rawWith": 3.36,
+        "rawWithout": 2.3055555555555554
+      },
+      {
+        "tag": "tired",
+        "t": "sleep",
+        "delta": -0.07031180893409994,
+        "tStat": -5.70790068469736,
+        "d": -0.7550296096435033,
+        "p": 1.147100792131539e-8,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 19,
+        "nO": 136,
+        "rawWith": 6.621052631578948,
+        "rawWithout": 7.113235294117647
+      },
+      {
+        "tag": "work",
+        "t": "sleep",
+        "delta": -0.09594768746121929,
+        "tStat": -5.206572467200157,
+        "d": -0.8378984837823313,
+        "p": 1.9272983808882316e-7,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 82,
+        "nO": 73,
+        "rawWith": 6.736585365853654,
+        "rawWithout": 7.408219178082188
+      },
+      {
+        "tag": "sad",
+        "t": "sleep",
+        "delta": -0.11929499072356209,
+        "tStat": -4.823329080941052,
+        "d": -1.0625199126787277,
+        "p": 0.0000014136860695401765,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 22,
+        "nO": 133,
+        "rawWith": 6.336363636363638,
+        "rawWithout": 7.17142857142857
+      },
+      {
+        "tag": "alcohol",
+        "t": "sleep",
+        "delta": 0.10610797510493564,
+        "tStat": 4.3810658025363285,
+        "d": 1.0135117723926863,
+        "p": 0.000011819413209046559,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 14,
+        "nO": 141,
+        "rawWith": 7.7285714285714295,
+        "rawWithout": 6.985815602836879
+      },
+      {
+        "tag": "social",
+        "t": "sleep",
+        "delta": 0.11536322558220369,
+        "tStat": 3.695136905463781,
+        "d": 0.9488170870298163,
+        "p": 0.0002198297949334016,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "large",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 7.7666666666666675,
+        "rawWithout": 6.95912408759124
+      },
+      {
+        "tag": "stressed",
+        "t": "thirst",
+        "delta": 0.19952153110047843,
+        "tStat": 3.4140851952931763,
+        "d": 0.5945817337140163,
+        "p": 0.0006400667292991713,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 44,
+        "nO": 95,
+        "rawWith": 1.2727272727272727,
+        "rawWithout": 0.8736842105263158
+      },
+      {
+        "tag": "work",
+        "t": "impat",
+        "delta": 0.09853881278538823,
+        "tStat": 3.1964175371033026,
+        "d": 0.558683172505406,
+        "p": 0.0013915846402086096,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 73,
+        "nO": 60,
+        "rawWith": 2.7260273972602738,
+        "rawWithout": 2.2333333333333334
+      },
+      {
+        "tag": "poorsleep",
+        "t": "head",
+        "delta": 0.3038194444444444,
+        "tStat": 2.9723081430280947,
+        "d": 0.6986557440349374,
+        "p": 0.002955836714829685,
+        "conf": 99,
+        "sig": "Strong",
+        "effect": "medium",
+        "nW": 27,
+        "nO": 128,
+        "rawWith": 0.4444444444444444,
+        "rawWithout": 0.140625
+      },
+      {
+        "tag": "outdoors",
+        "t": "impat",
+        "delta": -0.10032051282051224,
+        "tStat": -2.3813145123927963,
+        "d": -0.5931970833244663,
+        "p": 0.017250954490711123,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 16,
+        "nO": 117,
+        "rawWith": 2.0625,
+        "rawWithout": 2.5641025641025643
+      },
+      {
+        "tag": "alcohol",
+        "t": "impat",
+        "delta": -0.12906336088154213,
+        "tStat": -2.369874632386448,
+        "d": -0.7195067313185403,
+        "p": 0.017794090986569477,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 12,
+        "nO": 121,
+        "rawWith": 1.9166666666666667,
+        "rawWithout": 2.56198347107438
+      },
+      {
+        "tag": "poorsleep",
+        "t": "thirst",
+        "delta": 0.15108695652173915,
+        "tStat": 2.3429788174576007,
+        "d": 0.4659134457478079,
+        "p": 0.019130430622657624,
+        "conf": 98,
+        "sig": "Likely",
+        "effect": "small",
+        "nW": 24,
+        "nO": 115,
+        "rawWith": 1.25,
+        "rawWithout": 0.9478260869565217
+      },
+      {
+        "tag": "social",
+        "t": "impat",
+        "delta": -0.09853107344632717,
+        "tStat": -2.212718088140055,
+        "d": -0.5750598279103929,
+        "p": 0.026916995936403065,
+        "conf": 97,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 15,
+        "nO": 118,
+        "rawWith": 2.066666666666667,
+        "rawWithout": 2.559322033898305
+      },
+      {
+        "tag": "social",
+        "t": "thirst",
+        "delta": -0.21189024390243905,
+        "tStat": -2.006571123690515,
+        "d": -0.5614576958911495,
+        "p": 0.04479521075717163,
+        "conf": 96,
+        "sig": "Likely",
+        "effect": "medium",
+        "nW": 16,
+        "nO": 123,
+        "rawWith": 0.625,
+        "rawWithout": 1.048780487804878
+      },
+      {
+        "tag": "stressed",
+        "t": "head",
+        "delta": 0.14213395638629286,
+        "tStat": 1.9001207283443207,
+        "d": 0.34504767669263653,
+        "p": 0.057417146250547724,
+        "conf": 94,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 0.2916666666666667,
+        "rawWithout": 0.14953271028037382
+      },
+      {
+        "tag": "outdoors",
+        "t": "sleep",
+        "delta": 0.05789595643610246,
+        "tStat": 1.8331293311874692,
+        "d": 0.4653316989080654,
+        "p": 0.06678322422841765,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 7.411111111111111,
+        "rawWithout": 7.005839416058394
+      },
+      {
+        "tag": "exercise",
+        "t": "sleep",
+        "delta": 0.03776980418335518,
+        "tStat": 1.8121679812212113,
+        "d": 0.31091727249162526,
+        "p": 0.06996013580243199,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 7.235416666666666,
+        "rawWithout": 6.971028037383177
+      },
+      {
+        "tag": "sad",
+        "t": "head",
+        "delta": 0.1982228298017772,
+        "tStat": 1.8046277980020924,
+        "d": 0.45384638871941385,
+        "p": 0.07113283879068266,
+        "conf": 93,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 22,
+        "nO": 133,
+        "rawWith": 0.36363636363636365,
+        "rawWithout": 0.16541353383458646
+      },
+      {
+        "tag": "tired",
+        "t": "thirst",
+        "delta": 0.12764003673094587,
+        "tStat": 1.7516468766052862,
+        "d": 0.3916850684148888,
+        "p": 0.07983446224440516,
+        "conf": 92,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 18,
+        "nO": 121,
+        "rawWith": 1.2222222222222223,
+        "rawWithout": 0.9669421487603306
+      },
+      {
+        "tag": "sad",
+        "t": "thirst",
+        "delta": 0.12764003673094587,
+        "tStat": 1.7516468766052857,
+        "d": 0.3916850684148888,
+        "p": 0.07983446224440538,
+        "conf": 92,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 18,
+        "nO": 121,
+        "rawWith": 1.2222222222222223,
+        "rawWithout": 0.9669421487603306
+      },
+      {
+        "tag": "tired",
+        "t": "impat",
+        "delta": 0.07332657200811415,
+        "tStat": 1.714098404502907,
+        "d": 0.4239144989234461,
+        "p": 0.08651058854788918,
+        "conf": 91,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 17,
+        "nO": 116,
+        "rawWith": 2.823529411764706,
+        "rawWithout": 2.456896551724138
+      },
+      {
+        "tag": "caffeine",
+        "t": "impat",
+        "delta": -0.05374149659864014,
+        "tStat": -1.6577524414909917,
+        "d": -0.2976494645728796,
+        "p": 0.09736740885577211,
+        "conf": 90,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 84,
+        "nO": 49,
+        "rawWith": 2.4047619047619047,
+        "rawWithout": 2.673469387755102
+      },
+      {
+        "tag": "outdoors",
+        "t": "prod",
+        "delta": 0.16190476190476188,
+        "tStat": 1.6570586080171696,
+        "d": 0.7155912764012515,
+        "p": 0.09750759161448297,
+        "conf": 90,
+        "sig": "Possible",
+        "effect": "medium",
+        "nW": 7,
+        "nO": 15,
+        "rawWith": 1.8571428571428572,
+        "rawWithout": 1.5333333333333334
+      },
+      {
+        "tag": "work",
+        "t": "thirst",
+        "delta": 0.1008499170812604,
+        "tStat": 1.648168149810584,
+        "d": 0.2803778748334673,
+        "p": 0.09931814096902469,
+        "conf": 90,
+        "sig": "Possible",
+        "effect": "small",
+        "nW": 72,
+        "nO": 67,
+        "rawWith": 1.0972222222222223,
+        "rawWithout": 0.8955223880597015
+      },
+      {
+        "tag": "caffeine",
+        "t": "thirst",
+        "delta": -0.09148749451513821,
+        "tStat": -1.518540277996722,
+        "d": -0.25963368318181285,
+        "p": 0.12887830233168884,
+        "conf": 87,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 86,
+        "nO": 53,
+        "rawWith": 0.9302325581395349,
+        "rawWithout": 1.1132075471698113
+      },
+      {
+        "tag": "exercise",
+        "t": "impat",
+        "delta": -0.04578811369508984,
+        "tStat": -1.2754610923173546,
+        "d": -0.24400407719476186,
+        "p": 0.20214622446642405,
+        "conf": 80,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 43,
+        "nO": 90,
+        "rawWith": 2.3488372093023258,
+        "rawWithout": 2.577777777777778
+      },
+      {
+        "tag": "exercise",
+        "t": "head",
+        "delta": 0.08177570093457945,
+        "tStat": 1.122280028202172,
+        "d": 0.20048897341776584,
+        "p": 0.2617434956208886,
+        "conf": 74,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 48,
+        "nO": 107,
+        "rawWith": 0.25,
+        "rawWithout": 0.16822429906542055
+      },
+      {
+        "tag": "caffeine",
+        "t": "head",
+        "delta": -0.059295430763864676,
+        "tStat": -0.8872873540127746,
+        "d": -0.14765361657210632,
+        "p": 0.37492414447775735,
+        "conf": 63,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 94,
+        "nO": 61,
+        "rawWith": 0.1702127659574468,
+        "rawWithout": 0.22950819672131148
+      },
+      {
+        "tag": "outdoors",
+        "t": "head",
+        "delta": 0.09529602595296027,
+        "tStat": 0.8391015829181083,
+        "d": 0.22377809499960952,
+        "p": 0.4014122081854141,
+        "conf": 60,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 0.2777777777777778,
+        "rawWithout": 0.18248175182481752
+      },
+      {
+        "tag": "caffeine",
+        "t": "sleep",
+        "delta": 0.012848173800388829,
+        "tStat": 0.6275682791091685,
+        "d": 0.10336584218811318,
+        "p": 0.5302866805612982,
+        "conf": 47,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 94,
+        "nO": 61,
+        "rawWith": 7.088297872340426,
+        "rawWithout": 6.998360655737704
+      },
+      {
+        "tag": "alcohol",
+        "t": "prod",
+        "delta": 0.05833333333333335,
+        "tStat": 0.5473672395582644,
+        "d": 0.233687674210717,
+        "p": 0.5841264060391054,
+        "conf": 42,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 10,
+        "nO": 12,
+        "rawWith": 1.7,
+        "rawWithout": 1.5833333333333333
+      },
+      {
+        "tag": "social",
+        "t": "prod",
+        "delta": 0.05714285714285705,
+        "tStat": 0.5052911526399105,
+        "d": 0.22966770070528542,
+        "p": 0.6133543473892562,
+        "conf": 39,
+        "sig": "Weak",
+        "effect": "small",
+        "nW": 7,
+        "nO": 15,
+        "rawWith": 1.7142857142857142,
+        "rawWithout": 1.6
+      },
+      {
+        "tag": "tired",
+        "t": "head",
+        "delta": -0.04063467492260062,
+        "tStat": -0.4390559683994544,
+        "d": -0.10480567479548837,
+        "p": 0.6606210448911081,
+        "conf": 34,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 19,
+        "nO": 136,
+        "rawWith": 0.15789473684210525,
+        "rawWithout": 0.19852941176470587
+      },
+      {
+        "tag": "caffeine",
+        "t": "prod",
+        "delta": -0.033333333333333326,
+        "tStat": -0.30794088102571976,
+        "d": -0.13213749452868193,
+        "p": 0.758127455340365,
+        "conf": 24,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 10,
+        "nO": 12,
+        "rawWith": 1.6,
+        "rawWithout": 1.6666666666666667
+      },
+      {
+        "tag": "social",
+        "t": "head",
+        "delta": 0.032441200324412,
+        "tStat": 0.3052128961809288,
+        "d": 0.07892542972426596,
+        "p": 0.7602041483407422,
+        "conf": 24,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 18,
+        "nO": 137,
+        "rawWith": 0.2222222222222222,
+        "rawWithout": 0.1897810218978102
+      },
+      {
+        "tag": "exercise",
+        "t": "thirst",
+        "delta": -0.016626794258373212,
+        "tStat": -0.23938555668018668,
+        "d": -0.044717544117886934,
+        "p": 0.8108067284546507,
+        "conf": 19,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 44,
+        "nO": 95,
+        "rawWith": 0.9772727272727273,
+        "rawWithout": 1.0105263157894737
+      },
+      {
+        "tag": "alcohol",
+        "t": "head",
+        "delta": 0.022796352583586615,
+        "tStat": 0.1922719600565772,
+        "d": 0.05551458934050231,
+        "p": 0.8475292189569896,
+        "conf": 15,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 14,
+        "nO": 141,
+        "rawWith": 0.21428571428571427,
+        "rawWithout": 0.19148936170212766
+      },
+      {
+        "tag": "work",
+        "t": "head",
+        "delta": 0.0033411293017039934,
+        "tStat": 0.05223274833986891,
+        "d": 0.008403635222071902,
+        "p": 0.9583431031840353,
+        "conf": 4,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 82,
+        "nO": 73,
+        "rawWith": 0.1951219512195122,
+        "rawWithout": 0.1917808219178082
+      },
+      {
+        "tag": "alcohol",
+        "t": "thirst",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 13,
+        "nO": 126,
+        "rawWith": 1,
+        "rawWithout": 1
+      },
+      {
+        "tag": "outdoors",
+        "t": "thirst",
+        "delta": 0,
+        "tStat": 0,
+        "d": 0,
+        "p": 0.9999999989999999,
+        "conf": 0,
+        "sig": "Weak",
+        "effect": "tiny",
+        "nW": 15,
+        "nO": 124,
+        "rawWith": 1,
+        "rawWithout": 1
+      }
+    ]
+  },
+  "tagFactorsForTracker": [
+    {
+      "t": "impat",
+      "result": [
+        {
+          "tag": "stressed",
+          "t": "impat",
+          "delta": 0.25807096451774203,
+          "tStat": 11.339270369714438,
+          "d": 1.9902465318948341,
+          "p": 0,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "large",
+          "nW": 46,
+          "nO": 87,
+          "rawWith": 3.347826086956522,
+          "rawWithout": 2.057471264367816
+        },
+        {
+          "tag": "sad",
+          "t": "impat",
+          "delta": 0.22784602784602853,
+          "tStat": 7.591387352561418,
+          "d": 1.5620983693806016,
+          "p": 3.197442310920451e-14,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "large",
+          "nW": 22,
+          "nO": 111,
+          "rawWith": 3.4545454545454546,
+          "rawWithout": 2.315315315315315
+        },
+        {
+          "tag": "poorsleep",
+          "t": "impat",
+          "delta": 0.21088888888888951,
+          "tStat": 6.16611121707456,
+          "d": 1.3312262633520089,
+          "p": 7.027012305371727e-10,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "large",
+          "nW": 25,
+          "nO": 108,
+          "rawWith": 3.36,
+          "rawWithout": 2.3055555555555554
+        },
+        {
+          "tag": "work",
+          "t": "impat",
+          "delta": 0.09853881278538823,
+          "tStat": 3.1964175371033026,
+          "d": 0.558683172505406,
+          "p": 0.0013915846402086096,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "medium",
+          "nW": 73,
+          "nO": 60,
+          "rawWith": 2.7260273972602738,
+          "rawWithout": 2.2333333333333334
+        }
+      ]
+    },
+    {
+      "t": "sleep",
+      "result": [
+        {
+          "tag": "poorsleep",
+          "t": "sleep",
+          "delta": -0.23147734788359803,
+          "tStat": -16.45506112213936,
+          "d": -2.9863008337380266,
+          "p": 0,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "large",
+          "nW": 27,
+          "nO": 128,
+          "rawWith": 5.714814814814815,
+          "rawWithout": 7.335156249999996
+        },
+        {
+          "tag": "stressed",
+          "t": "sleep",
+          "delta": -0.1338200934579437,
+          "tStat": -7.136680085317446,
+          "d": -1.2423162969049149,
+          "p": 9.627854069549358e-13,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "large",
+          "nW": 48,
+          "nO": 107,
+          "rawWith": 6.40625,
+          "rawWithout": 7.342990654205608
+        },
+        {
+          "tag": "tired",
+          "t": "sleep",
+          "delta": -0.07031180893409994,
+          "tStat": -5.70790068469736,
+          "d": -0.7550296096435033,
+          "p": 1.147100792131539e-8,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "medium",
+          "nW": 19,
+          "nO": 136,
+          "rawWith": 6.621052631578948,
+          "rawWithout": 7.113235294117647
+        },
+        {
+          "tag": "work",
+          "t": "sleep",
+          "delta": -0.09594768746121929,
+          "tStat": -5.206572467200157,
+          "d": -0.8378984837823313,
+          "p": 1.9272983808882316e-7,
+          "conf": 99,
+          "sig": "Strong",
+          "effect": "large",
+          "nW": 82,
+          "nO": 73,
+          "rawWith": 6.736585365853654,
+          "rawWithout": 7.408219178082188
+        }
+      ]
+    }
+  ],
+  "smoothing": {
+    "win": {
+      "30": 3,
+      "77": 4,
+      "90": 4,
+      "154": 7,
+      "180": 8,
+      "462": 21,
+      "1000": 21
+    },
+    "sleepSmoothed90": {
+      "win": 4,
+      "startD": 64,
+      "endD": 154,
+      "raw": [
+        {
+          "d": 64,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 65,
+          "n": 0.5
+        },
+        {
+          "d": 66,
+          "n": 0.5857142857142856
+        },
+        {
+          "d": 67,
+          "n": 0.7142857142857143
+        },
+        {
+          "d": 68,
+          "n": 0.7000000000000001
+        },
+        {
+          "d": 69,
+          "n": 0.5
+        },
+        {
+          "d": 70,
+          "n": 0.5714285714285714
+        },
+        {
+          "d": 71,
+          "n": 0.5285714285714286
+        },
+        {
+          "d": 72,
+          "n": 0.5285714285714286
+        },
+        {
+          "d": 73,
+          "n": 0.5714285714285714
+        },
+        {
+          "d": 74,
+          "n": 0.7571428571428572
+        },
+        {
+          "d": 75,
+          "n": 0.6285714285714287
+        },
+        {
+          "d": 76,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 77,
+          "n": 0.6428571428571429
+        },
+        {
+          "d": 78,
+          "n": 0.6
+        },
+        {
+          "d": 79,
+          "n": 0.6
+        },
+        {
+          "d": 80,
+          "n": 0.5714285714285714
+        },
+        {
+          "d": 81,
+          "n": 0.8142857142857142
+        },
+        {
+          "d": 82,
+          "n": 0.7000000000000001
+        },
+        {
+          "d": 83,
+          "n": 0.6
+        },
+        {
+          "d": 84,
+          "n": 0.7000000000000001
+        },
+        {
+          "d": 85,
+          "n": 0.7428571428571428
+        },
+        {
+          "d": 86,
+          "n": 0.6285714285714287
+        },
+        {
+          "d": 87,
+          "n": 0.6571428571428571
+        },
+        {
+          "d": 88,
+          "n": 0.8142857142857142
+        },
+        {
+          "d": 89,
+          "n": 0.7571428571428572
+        },
+        {
+          "d": 90,
+          "n": 0.6857142857142857
+        },
+        {
+          "d": 91,
+          "n": 0.6142857142857142
+        },
+        {
+          "d": 92,
+          "n": 0.6285714285714287
+        },
+        {
+          "d": 93,
+          "n": 0.6142857142857142
+        },
+        {
+          "d": 94,
+          "n": 0.6571428571428571
+        },
+        {
+          "d": 95,
+          "n": 0.5285714285714286
+        },
+        {
+          "d": 96,
+          "n": 0.5
+        },
+        {
+          "d": 97,
+          "n": 0.29999999999999993
+        },
+        {
+          "d": 98,
+          "n": 0.38571428571428573
+        },
+        {
+          "d": 99,
+          "n": 0.2857142857142857
+        },
+        {
+          "d": 100,
+          "n": 0.2857142857142857
+        },
+        {
+          "d": 101,
+          "n": 0.32857142857142857
+        },
+        {
+          "d": 102,
+          "n": 0.4428571428571428
+        },
+        {
+          "d": 103,
+          "n": 0.38571428571428573
+        },
+        {
+          "d": 104,
+          "n": 0.2571428571428571
+        },
+        {
+          "d": 105,
+          "n": 0.31428571428571433
+        },
+        {
+          "d": 106,
+          "n": 0.38571428571428573
+        },
+        {
+          "d": 107,
+          "n": 0.3714285714285714
+        },
+        {
+          "d": 108,
+          "n": 0.39999999999999997
+        },
+        {
+          "d": 109,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 110,
+          "n": 0.4571428571428572
+        },
+        {
+          "d": 111,
+          "n": 0.38571428571428573
+        },
+        {
+          "d": 112,
+          "n": 0.4142857142857143
+        },
+        {
+          "d": 113,
+          "n": 0.4142857142857143
+        },
+        {
+          "d": 114,
+          "n": 0.3714285714285714
+        },
+        {
+          "d": 115,
+          "n": 0.35714285714285715
+        },
+        {
+          "d": 116,
+          "n": 0.5857142857142856
+        },
+        {
+          "d": 117,
+          "n": 0.5285714285714286
+        },
+        {
+          "d": 118,
+          "n": 0.4571428571428572
+        },
+        {
+          "d": 119,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 120,
+          "n": 0.4571428571428572
+        },
+        {
+          "d": 121,
+          "n": 0.5285714285714286
+        },
+        {
+          "d": 122,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 123,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 124,
+          "n": 0.6428571428571429
+        },
+        {
+          "d": 125,
+          "n": 0.4142857142857143
+        },
+        {
+          "d": 126,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 127,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 128,
+          "n": 0.4571428571428572
+        },
+        {
+          "d": 129,
+          "n": 0.38571428571428573
+        },
+        {
+          "d": 130,
+          "n": 0.4714285714285714
+        },
+        {
+          "d": 131,
+          "n": 0.5714285714285714
+        },
+        {
+          "d": 132,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 133,
+          "n": 0.5285714285714286
+        },
+        {
+          "d": 134,
+          "n": 0.5714285714285714
+        },
+        {
+          "d": 135,
+          "n": 0.6
+        },
+        {
+          "d": 136,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 137,
+          "n": 0.6857142857142857
+        },
+        {
+          "d": 138,
+          "n": 0.5571428571428572
+        },
+        {
+          "d": 139,
+          "n": 0.4142857142857143
+        },
+        {
+          "d": 140,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 141,
+          "n": 0.5571428571428572
+        },
+        {
+          "d": 142,
+          "n": 0.42857142857142855
+        },
+        {
+          "d": 143,
+          "n": 0.4571428571428572
+        },
+        {
+          "d": 144,
+          "n": 0.6428571428571429
+        },
+        {
+          "d": 145,
+          "n": 0.6428571428571429
+        },
+        {
+          "d": 146,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 147,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 148,
+          "n": 0.5571428571428572
+        },
+        {
+          "d": 149,
+          "n": 0.48571428571428577
+        },
+        {
+          "d": 150,
+          "n": 0.5
+        },
+        {
+          "d": 151,
+          "n": 0.6428571428571429
+        },
+        {
+          "d": 152,
+          "n": 0.7571428571428572
+        },
+        {
+          "d": 153,
+          "n": 0.5428571428571428
+        },
+        {
+          "d": 154,
+          "n": 0.5428571428571428
+        }
+      ],
+      "sm": [
+        {
+          "d": 64,
+          "n": 0.6085714285714285
+        },
+        {
+          "d": 65,
+          "n": 0.5904761904761905
+        },
+        {
+          "d": 66,
+          "n": 0.5877551020408163
+        },
+        {
+          "d": 67,
+          "n": 0.5803571428571428
+        },
+        {
+          "d": 68,
+          "n": 0.5746031746031746
+        },
+        {
+          "d": 69,
+          "n": 0.5777777777777777
+        },
+        {
+          "d": 70,
+          "n": 0.6063492063492063
+        },
+        {
+          "d": 71,
+          "n": 0.6111111111111112
+        },
+        {
+          "d": 72,
+          "n": 0.5920634920634922
+        },
+        {
+          "d": 73,
+          "n": 0.5857142857142859
+        },
+        {
+          "d": 74,
+          "n": 0.5968253968253969
+        },
+        {
+          "d": 75,
+          "n": 0.6
+        },
+        {
+          "d": 76,
+          "n": 0.6047619047619047
+        },
+        {
+          "d": 77,
+          "n": 0.6365079365079365
+        },
+        {
+          "d": 78,
+          "n": 0.6507936507936508
+        },
+        {
+          "d": 79,
+          "n": 0.6333333333333333
+        },
+        {
+          "d": 80,
+          "n": 0.6412698412698412
+        },
+        {
+          "d": 81,
+          "n": 0.6634920634920635
+        },
+        {
+          "d": 82,
+          "n": 0.6619047619047619
+        },
+        {
+          "d": 83,
+          "n": 0.6682539682539683
+        },
+        {
+          "d": 84,
+          "n": 0.6920634920634922
+        },
+        {
+          "d": 85,
+          "n": 0.7126984126984127
+        },
+        {
+          "d": 86,
+          "n": 0.6984126984126984
+        },
+        {
+          "d": 87,
+          "n": 0.6888888888888888
+        },
+        {
+          "d": 88,
+          "n": 0.692063492063492
+        },
+        {
+          "d": 89,
+          "n": 0.6825396825396824
+        },
+        {
+          "d": 90,
+          "n": 0.673015873015873
+        },
+        {
+          "d": 91,
+          "n": 0.6619047619047619
+        },
+        {
+          "d": 92,
+          "n": 0.6444444444444444
+        },
+        {
+          "d": 93,
+          "n": 0.5873015873015873
+        },
+        {
+          "d": 94,
+          "n": 0.546031746031746
+        },
+        {
+          "d": 95,
+          "n": 0.5015873015873016
+        },
+        {
+          "d": 96,
+          "n": 0.465079365079365
+        },
+        {
+          "d": 97,
+          "n": 0.4317460317460317
+        },
+        {
+          "d": 98,
+          "n": 0.4126984126984127
+        },
+        {
+          "d": 99,
+          "n": 0.38253968253968246
+        },
+        {
+          "d": 100,
+          "n": 0.35238095238095235
+        },
+        {
+          "d": 101,
+          "n": 0.33174603174603173
+        },
+        {
+          "d": 102,
+          "n": 0.3412698412698413
+        },
+        {
+          "d": 103,
+          "n": 0.33968253968253964
+        },
+        {
+          "d": 104,
+          "n": 0.35238095238095235
+        },
+        {
+          "d": 105,
+          "n": 0.3746031746031746
+        },
+        {
+          "d": 106,
+          "n": 0.3888888888888889
+        },
+        {
+          "d": 107,
+          "n": 0.38253968253968257
+        },
+        {
+          "d": 108,
+          "n": 0.38571428571428573
+        },
+        {
+          "d": 109,
+          "n": 0.40317460317460313
+        },
+        {
+          "d": 110,
+          "n": 0.4095238095238095
+        },
+        {
+          "d": 111,
+          "n": 0.40634920634920635
+        },
+        {
+          "d": 112,
+          "n": 0.43015873015873013
+        },
+        {
+          "d": 113,
+          "n": 0.4444444444444444
+        },
+        {
+          "d": 114,
+          "n": 0.44126984126984126
+        },
+        {
+          "d": 115,
+          "n": 0.4444444444444444
+        },
+        {
+          "d": 116,
+          "n": 0.45238095238095233
+        },
+        {
+          "d": 117,
+          "n": 0.4650793650793651
+        },
+        {
+          "d": 118,
+          "n": 0.473015873015873
+        },
+        {
+          "d": 119,
+          "n": 0.4920634920634921
+        },
+        {
+          "d": 120,
+          "n": 0.523809523809524
+        },
+        {
+          "d": 121,
+          "n": 0.5047619047619049
+        },
+        {
+          "d": 122,
+          "n": 0.5
+        },
+        {
+          "d": 123,
+          "n": 0.5031746031746032
+        },
+        {
+          "d": 124,
+          "n": 0.5
+        },
+        {
+          "d": 125,
+          "n": 0.4920634920634921
+        },
+        {
+          "d": 126,
+          "n": 0.48571428571428565
+        },
+        {
+          "d": 127,
+          "n": 0.49523809523809526
+        },
+        {
+          "d": 128,
+          "n": 0.49523809523809526
+        },
+        {
+          "d": 129,
+          "n": 0.4825396825396825
+        },
+        {
+          "d": 130,
+          "n": 0.5
+        },
+        {
+          "d": 131,
+          "n": 0.5126984126984127
+        },
+        {
+          "d": 132,
+          "n": 0.5126984126984127
+        },
+        {
+          "d": 133,
+          "n": 0.5380952380952381
+        },
+        {
+          "d": 134,
+          "n": 0.557142857142857
+        },
+        {
+          "d": 135,
+          "n": 0.5507936507936508
+        },
+        {
+          "d": 136,
+          "n": 0.5476190476190477
+        },
+        {
+          "d": 137,
+          "n": 0.5492063492063493
+        },
+        {
+          "d": 138,
+          "n": 0.5380952380952381
+        },
+        {
+          "d": 139,
+          "n": 0.5253968253968254
+        },
+        {
+          "d": 140,
+          "n": 0.5301587301587302
+        },
+        {
+          "d": 141,
+          "n": 0.5476190476190477
+        },
+        {
+          "d": 142,
+          "n": 0.5317460317460317
+        },
+        {
+          "d": 143,
+          "n": 0.5301587301587302
+        },
+        {
+          "d": 144,
+          "n": 0.546031746031746
+        },
+        {
+          "d": 145,
+          "n": 0.5396825396825397
+        },
+        {
+          "d": 146,
+          "n": 0.5333333333333333
+        },
+        {
+          "d": 147,
+          "n": 0.5571428571428572
+        },
+        {
+          "d": 148,
+          "n": 0.5904761904761906
+        },
+        {
+          "d": 149,
+          "n": 0.5793650793650794
+        },
+        {
+          "d": 150,
+          "n": 0.5682539682539682
+        },
+        {
+          "d": 151,
+          "n": 0.5714285714285714
+        },
+        {
+          "d": 152,
+          "n": 0.5755102040816327
+        },
+        {
+          "d": 153,
+          "n": 0.5785714285714285
+        },
+        {
+          "d": 154,
+          "n": 0.5971428571428571
+        }
+      ]
+    }
+  }
+}

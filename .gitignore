@@ -1,0 +1,33 @@
+.DS_Store
+*.log
+
+# Xcode and Swift
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+build/
+*.xcresult
+*.xcarchive
+*.ipa
+
+# Local settings and signing
+Tracker/Config/Local.xcconfig
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+
+# Editors and agents
+.idea/
+.vscode/
+AGENTS.md
+CLAUDE.md
+.claude/
+.agents/
+.scratch/
+.superpowers/
+.playwright-mcp/
